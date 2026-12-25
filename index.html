@@ -4,380 +4,184 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#17211d">
-<meta name="description" content="श्री समर्थ फुटवेअर, यवतमाळ. पुरुष, महिला आणि मुलांसाठी आकर्षक व आरामदायी पादत्राणे.">
-
-<title>श्री समर्थ फुटवेअर | यवतमाळ</title>
+<meta name="theme-color" content="#f5c928">
+<meta name="description" content="श्री समर्थ फुटवेअर, यवतमाळ. पुरुष, महिला आणि मुलांसाठी आकर्षक पादत्राणे.">
+<title>श्री समर्थ फुटवेअर | Yavatmal</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
 
 <style>
 :root {
-  --ink:#17211d;
-  --muted:#66716b;
-  --cream:#f6f4ee;
-  --paper:#fffefa;
-  --accent:#c77b45;
-  --line:#e7e3d9;
+  --yellow:#f5c928;
+  --gold:#d5a500;
+  --cream:#fff9df;
+  --white:#ffffff;
+  --text:#4b3900;
 }
-
-* {
-  box-sizing:border-box;
-}
-
-html {
-  scroll-behavior:smooth;
-}
-
+* {box-sizing:border-box;margin:0;padding:0}
 body {
-  margin:0;
-  background:var(--cream);
-  color:var(--ink);
-  font-family:"Noto Sans Devanagari",Arial,sans-serif;
+  font-family:'Mukta',sans-serif;
+  background:#fffdf5;
+  color:var(--text);
 }
-
-a {
-  text-decoration:none;
-  color:inherit;
-}
-
-.wrap {
-  width:min(1120px,92%);
-  margin:auto;
-}
-
+a {text-decoration:none;color:inherit}
 header {
-  background:var(--ink);
-  color:white;
+  background:var(--yellow);
+  padding:14px 6%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:12px;
+  box-shadow:0 3px 12px #b58b0030;
   position:sticky;
   top:0;
   z-index:10;
 }
-
-.nav {
-  min-height:76px;
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:18px;
+.logo {
+  font-family:'Tiro Devanagari Marathi',serif;
+  font-size:25px;
+  font-weight:bold;
 }
-
-.brand {
-  display:flex;
-  align-items:center;
-  gap:11px;
-  font-weight:800;
-  font-size:17px;
-}
-
-.brand img {
-  width:52px;
-  height:52px;
-  object-fit:contain;
-  border-radius:50%;
-  background:white;
-}
-
-.brand small {
-  display:block;
-  color:#e7b58d;
-  font-size:10px;
-  margin-top:3px;
-}
-
-nav {
-  display:flex;
-  gap:22px;
-  font-size:13px;
-}
-
-nav a:hover {
-  color:#e7b58d;
-}
-
-.btn {
-  display:inline-flex;
-  align-items:center;
-  justify-content:center;
-  border-radius:999px;
-  padding:13px 20px;
-  background:var(--accent);
-  color:white;
-  font-weight:700;
-  font-size:13px;
-  transition:0.2s;
-}
-
-.btn:hover {
-  opacity:0.85;
-  transform:translateY(-2px);
-}
-
-.btn.outline {
-  background:transparent;
-  border:1px solid white;
-}
-
+.logo span {color:#fff}
+nav {display:flex;gap:20px;flex-wrap:wrap}
+nav a {font-weight:700;font-size:15px}
+nav a:hover {color:white}
 .hero {
-  background:linear-gradient(110deg,#17211d,#26372f,#435144);
-  color:white;
-  padding:72px 0;
-}
-
-.hero-grid {
+  padding:55px 7%;
+  min-height:370px;
   display:grid;
-  grid-template-columns:1.05fr .95fr;
+  grid-template-columns:1fr 1fr;
   align-items:center;
-  gap:40px;
+  gap:30px;
+  background:linear-gradient(120deg,#fff4b5,#ffffff);
 }
-
-.eyebrow {
-  color:#e6ae7d;
-  font-size:12px;
-  font-weight:700;
+.hero h1 {
+  font-family:'Tiro Devanagari Marathi',serif;
+  font-size:clamp(30px,5vw,48px);
+  line-height:1.5;
+  margin-bottom:15px;
 }
-
-h1 {
-  font-size:clamp(36px,5.7vw,62px);
-  line-height:1.25;
-  margin:14px 0;
+.hero h1 span {color:#c29300}
+.hero p {font-size:17px;margin-bottom:22px}
+.hero img {
+  width:100%;
+  max-height:310px;
+  object-fit:cover;
+  border-radius:22px;
+  border:5px solid #edc43b;
 }
-
-.hero p {
-  color:#d4ddd6;
-  line-height:1.9;
-  font-size:15px;
-}
-
-.actions {
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-  margin-top:24px;
-}
-
-.visual {
-  height:360px;
-  border-radius:26px;
-  background:
-    linear-gradient(0deg,#17211d55,#17211d22),
-    url('https://images.unsplash.com/photo-1638984498411-345388047a8e?auto=format&fit=crop&w=1600')
-    center/cover;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  padding:20px;
-  text-align:center;
-}
-
-.visual span {
+.btn {
+  display:inline-block;
+  background:var(--gold);
   color:white;
+  padding:12px 25px;
+  border-radius:30px;
   font-weight:800;
-  text-shadow:0 2px 12px black;
-  font-size:20px;
+  border:0;
+  cursor:pointer;
+  font-family:inherit;
 }
-
-section {
-  padding:64px 0;
+.btn:hover {background:#b78c00}
+.section {padding:45px 6%}
+.section-title {
+  text-align:center;
+  font-family:'Tiro Devanagari Marathi',serif;
+  font-size:30px;
+  margin-bottom:28px;
 }
-
-.section-head {
-  margin-bottom:26px;
+.section-title span {color:#c29300}
+.categories {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
 }
-
-h2 {
-  font-size:clamp(25px,4vw,36px);
-  margin:8px 0;
+.category {
+  background:white;
+  border:1px solid #f0d77c;
+  border-radius:18px;
+  overflow:hidden;
+  text-align:center;
+  box-shadow:0 4px 15px #a27c0015;
 }
-
-.sub {
-  color:var(--muted);
-  line-height:1.8;
+.category img {
+  width:100%;
+  height:180px;
+  object-fit:cover;
 }
-
-.categories,
+.category h3 {padding:14px;font-size:20px}
 .products {
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:18px;
+  gap:20px;
 }
-
-.category,
 .product {
-  background:var(--paper);
-  border:1px solid var(--line);
-  border-radius:20px;
+  background:white;
+  border-radius:18px;
   overflow:hidden;
-  padding:16px;
+  border:1px solid #eed77f;
+  box-shadow:0 5px 18px #8b6b0015;
+  text-align:center;
+  padding-bottom:18px;
 }
-
-.category .symbol {
+.product img {
   width:100%;
-  height:145px;
-  border-radius:14px;
-  background-size:cover;
-  background-position:center;
-}
-
-.category h3 {
-  margin:12px 0 5px;
-}
-
-.category p,
-.product p {
-  color:var(--muted);
-  font-size:13px;
-  line-height:1.7;
-}
-
-.band {
-  background:#e9e5da;
-}
-
-.product {
-  padding:0;
-}
-
-.product-art {
   height:210px;
-  background-size:cover;
-  background-position:center;
+  object-fit:cover;
 }
-
-.product-info {
-  padding:18px;
+.product h3 {margin:12px 5px 5px}
+.price {font-size:20px;color:#bd8d00;font-weight:800}
+.product .btn {margin-top:12px}
+.banner {
+  background:var(--yellow);
+  padding:35px 20px;
+  text-align:center;
+  border-radius:18px;
 }
-
-.tag {
-  font-size:11px;
-  color:#a76337;
-  font-weight:800;
+.banner h2 {
+  font-family:'Tiro Devanagari Marathi',serif;
+  font-size:29px;
 }
-
-.product h3 {
+.about {
+  text-align:center;
+  max-width:750px;
+  margin:auto;
+  line-height:1.9;
   font-size:17px;
 }
-
-.order {
-  font-size:12px;
-  font-weight:800;
-  color:#3d7254;
-}
-
-.order:hover {
-  text-decoration:underline;
-}
-
-.band-grid,
-.contact {
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:25px;
-  align-items:center;
-}
-
-.band-card {
-  background:var(--ink);
-  color:white;
-  border-radius:22px;
-  padding:30px;
-}
-
-.band-card p {
-  line-height:1.9;
-  color:#d0d8d1;
-}
-
-.contact-card {
-  background:var(--paper);
-  border:1px solid var(--line);
-  border-radius:20px;
-  padding:26px;
-}
-
-.contact-card p {
-  line-height:1.9;
-  color:var(--muted);
-}
-
-.contact-card a:not(.btn) {
-  color:#39734f;
-  font-weight:700;
-}
-
 footer {
-  background:var(--ink);
-  color:white;
-  padding:26px 0;
-  font-size:12px;
+  background:#fff0a8;
+  text-align:center;
+  padding:28px 15px;
+  line-height:2;
 }
-
-.foot {
-  display:flex;
-  justify-content:space-between;
-  gap:20px;
-  flex-wrap:wrap;
-}
-
-.wa-float {
+.whatsapp {
   position:fixed;
   right:18px;
-  bottom:18px;
-  z-index:20;
-  border-radius:50px;
-  padding:14px 18px;
-  background:#218c58;
+  bottom:20px;
+  background:#20b65a;
   color:white;
-  font-size:13px;
+  padding:13px 18px;
+  border-radius:35px;
   font-weight:800;
-  box-shadow:0 4px 15px #0003;
+  z-index:20;
+  box-shadow:0 3px 12px #0002;
 }
-
-@media(max-width:760px) {
-  nav {
-    display:none;
-  }
-
-  .hero {
-    padding:48px 0;
-  }
-
-  .hero-grid,
-  .band-grid,
-  .contact {
-    grid-template-columns:1fr;
-  }
-
-  .visual {
-    height:245px;
-  }
-
-  .categories,
-  .products {
-    grid-template-columns:1fr 1fr;
-  }
+@media(max-width:700px) {
+  header {justify-content:center;text-align:center}
+  nav {justify-content:center;gap:13px}
+  .hero {grid-template-columns:1fr;text-align:center;padding:35px 6%}
+  .hero img {max-height:230px}
+  .categories,.products {grid-template-columns:repeat(2,1fr);gap:12px}
+  .category img {height:130px}
+  .product img {height:140px}
+  .section {padding:35px 4%}
+  .logo {font-size:22px}
 }
-
-@media(max-width:480px) {
-  .categories,
-  .products {
-    grid-template-columns:1fr;
-  }
-
-  .brand {
-    font-size:14px;
-  }
-
-  .brand img {
-    width:44px;
-    height:44px;
-  }
-
-  .nav > .btn {
-    padding:10px 14px;
-    font-size:11px;
-  }
+@media(max-width:390px) {
+  .categories,.products {grid-template-columns:1fr}
+  .category img,.product img {height:200px}
 }
 </style>
 </head>
@@ -385,287 +189,133 @@ footer {
 <body>
 
 <header>
-<div class="wrap nav">
-
-<a class="brand" href="#home">
-<img src="assets/a_devotional_logo_style_composition_a_circular_or-1.png" alt="श्री स्वामी समर्थ महाराजांचा लोगो">
-<span>
-श्री समर्थ फुटवेअर
-<small>आरामदायी पाऊलवाट · यवतमाळ</small>
-</span>
-</a>
-
-<nav>
-<a href="#collections">कलेक्शन</a>
-<a href="#featured">लोकप्रिय प्रकार</a>
-<a href="#about">आमच्याबद्दल</a>
-<a href="#contact">संपर्क</a>
-</nav>
-
-<a class="btn" href="#contact">संपर्क</a>
-
-</div>
+  <div class="logo">॥ श्री समर्थ <span>फुटवेअर</span> ॥</div>
+  <nav>
+    <a href="#home">होम</a>
+    <a href="#categories">कलेक्शन</a>
+    <a href="#products">उत्पादने</a>
+    <a href="#about">आमच्याबद्दल</a>
+    <a href="#contact">संपर्क</a>
+  </nav>
 </header>
 
-<main>
-
 <section class="hero" id="home">
-<div class="wrap hero-grid">
-
-<div>
-
-<div class="eyebrow">
-तुमच्या रोजच्या वापरासाठी पादत्राणांचे खास ठिकाण
-</div>
-
-<h1>
-तुमच्या प्रत्येक<br>
-पावलासाठी योग्य निवड.
-</h1>
-
-<p>
-यवतमाळ येथील श्री समर्थ फुटवेअरमध्ये पुरुष,
-महिला आणि लहान मुलांसाठी पादत्राणांचे विविध प्रकार पाहा.
-आवडती शैली निवडा आणि WhatsApp वर थेट चौकशी करा.
-</p>
-
-<div class="actions">
-
-<a class="btn" href="#collections">
-कलेक्शन पाहा
-</a>
-
-<a class="btn outline"
-href="https://wa.me/919764707673"
-target="_blank" rel="noopener">
-WhatsApp वर संपर्क करा
-</a>
-
-</div>
-</div>
-
-<div class="visual">
-<span>आत्मविश्वासाने प्रत्येक पाऊल टाका</span>
-</div>
-
-</div>
+  <div>
+    <h1>तुमच्या प्रत्येक पावलाला <span>नवी स्टाईल!</span></h1>
+    <p>पुरुष, महिला आणि मुलांसाठी सुंदर, आरामदायी आणि आकर्षक पादत्राणे.</p>
+    <a href="#products" class="btn">कलेक्शन पाहा →</a>
+  </div>
+  <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900" alt="Premium Shoes">
 </section>
 
-<section id="collections">
-<div class="wrap">
-
-<div class="section-head">
-<div class="eyebrow">विभागानुसार खरेदी</div>
-<h2>प्रत्येक पावलासाठी खास</h2>
-<p class="sub">संपूर्ण कुटुंबासाठी पादत्राणांची निवड.</p>
-</div>
-
-<div class="categories">
-
-<div class="category">
-<div class="symbol"
-style="background-image:url('https://images.unsplash.com/photo-1680204101678-01741d4d4a2a?auto=format&fit=crop&w=1200')">
-</div>
-<h3>पुरुष</h3>
-<p>रोजच्या वापरासाठी, फॉर्मल आणि कॅज्युअल प्रकार.</p>
-</div>
-
-<div class="category">
-<div class="symbol"
-style="background-image:url('https://images.unsplash.com/photo-1660632530070-1f543fd36fb2?auto=format&fit=crop&w=1200')">
-</div>
-<h3>महिला</h3>
-<p>आरामदायी आणि आकर्षक पादत्राणे.</p>
-</div>
-
-<div class="category">
-<div class="symbol"
-style="background-image:url('https://images.unsplash.com/photo-1668706976931-52bac93e9d1b?auto=format&fit=crop&w=1200')">
-</div>
-<h3>लहान मुले</h3>
-<p>लहान पावलांसाठी खेळकर आणि आरामदायी प्रकार.</p>
-</div>
-
-</div>
-</div>
+<section class="section" id="categories">
+  <h2 class="section-title">आमचे <span>कलेक्शन</span></h2>
+  <div class="categories">
+    <div class="category">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Men shoes">
+      <h3>पुरुषांचे शूज</h3>
+    </div>
+    <div class="category">
+      <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Women shoes">
+      <h3>महिलांचे फुटवेअर</h3>
+    </div>
+    <div class="category">
+      <img src="https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=600" alt="Kids shoes">
+      <h3>मुलांचे शूज</h3>
+    </div>
+  </div>
 </section>
 
-<section id="featured" class="band">
-<div class="wrap">
+<section class="section" id="products">
+  <h2 class="section-title">लोकप्रिय <span>उत्पादने</span></h2>
+  <div class="products">
 
-<div class="section-head">
-<div class="eyebrow">आमचे कलेक्शन पाहा</div>
-<h2>लोकप्रिय प्रकार</h2>
-<p class="sub">
-ही प्रातिनिधिक छायाचित्रे आहेत.
-उपलब्ध डिझाईन्स, साइज आणि किंमतींसाठी संपर्क साधा.
-</p>
-</div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Sports shoes">
+      <h3>स्पोर्ट्स शूज</h3>
+      <p class="price">किंमत दुकानात विचारा</p>
+      <a class="btn order" href="#">ऑर्डर करा</a>
+    </div>
 
-<div class="products">
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Ladies footwear">
+      <h3>लेडीज सँडल</h3>
+      <p class="price">किंमत दुकानात विचारा</p>
+      <a class="btn order" href="#">ऑर्डर करा</a>
+    </div>
 
-<div class="product">
-<div class="product-art"
-style="background-image:url('https://images.unsplash.com/photo-1680204101678-01741d4d4a2a?auto=format&fit=crop&w=1200')">
-</div>
-<div class="product-info">
-<div class="tag">पुरुष · कॅज्युअल</div>
-<h3>रोजच्या वापरासाठी स्पोर्ट्स शूज</h3>
-<p>रोजच्या वापरासाठी आणि बाहेर जाण्यासाठी विविध पर्याय.</p>
-<a class="order"
-href="https://wa.me/919764707673?text=Namaskar%2C%20purushanchya%20shoes%20design%2C%20size%20aani%20kimati%20pathva."
-target="_blank" rel="noopener">
-WhatsApp वर चौकशी करा →
-</a>
-</div>
-</div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=600" alt="Casual shoes">
+      <h3>कॅज्युअल शूज</h3>
+      <p class="price">किंमत दुकानात विचारा</p>
+      <a class="btn order" href="#">ऑर्डर करा</a>
+    </div>
 
-<div class="product">
-<div class="product-art"
-style="background-image:url('https://images.unsplash.com/photo-1660632530070-1f543fd36fb2?auto=format&fit=crop&w=1200')">
-</div>
-<div class="product-info">
-<div class="tag">महिला · आरामदायी</div>
-<h3>रोजच्या वापरासाठी फ्लॅट्स</h3>
-<p>दररोजच्या वापरासाठी आरामदायी पर्याय.</p>
-<a class="order"
-href="https://wa.me/919764707673?text=Namaskar%2C%20mahilancha%20footwear%20design%2C%20size%20aani%20kimati%20pathva."
-target="_blank" rel="noopener">
-WhatsApp वर चौकशी करा →
-</a>
-</div>
-</div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600" alt="Sneakers">
+      <h3>फॅशन स्नीकर्स</h3>
+      <p class="price">किंमत दुकानात विचारा</p>
+      <a class="btn order" href="#">ऑर्डर करा</a>
+    </div>
 
-<div class="product">
-<div class="product-art"
-style="background-image:url('https://images.unsplash.com/photo-1668706976931-52bac93e9d1b?auto=format&fit=crop&w=1200')">
-</div>
-<div class="product-info">
-<div class="tag">लहान मुले · अॅक्टिव्ह</div>
-<h3>मुलांसाठी पादत्राणे</h3>
-<p>उपलब्ध साइज आणि रंगीत डिझाईन्सबद्दल विचारा.</p>
-<a class="order"
-href="https://wa.me/919764707673?text=Namaskar%2C%20mulanchya%20footwear%20design%2C%20size%20aani%20kimati%20pathva."
-target="_blank" rel="noopener">
-WhatsApp वर चौकशी करा →
-</a>
-</div>
-</div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?w=600" alt="Shoes">
+      <h3>किड्स फुटवेअर</h3>
+      <p class="price">किंमत दुकानात विचारा</p>
+      <a class="btn order" href="#">ऑर्डर करा</a>
+    </div>
 
-</div>
-</div>
+    <div class="product">
+      <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600" alt="Casual sneakers">
+      <h3>कॅज्युअल स्नीकर्स</h3>
+      <p class="price">किंमत दुकानात विचारा</p>
+      <a class="btn order" href="#">ऑर्डर करा</a>
+    </div>
+
+  </div>
 </section>
 
-<section id="about">
-<div class="wrap band-grid">
-
-<div>
-<div class="eyebrow">आमच्या दुकानात आपले स्वागत आहे</div>
-
-<h2>
-चांगली पादत्राणे.<br>
-दररोजचा अधिक आराम.
-</h2>
-
-<p class="sub">
-श्री समर्थ फुटवेअरमध्ये पुरुष, महिला आणि लहान मुलांसाठी
-पादत्राणांचे विविध पर्याय मिळतील. नवीन कलेक्शन,
-उपलब्धता आणि किंमती जाणून घेण्यासाठी आमच्या दुकानाला भेट द्या.
-</p>
-</div>
-
-<div class="band-card">
-
-<div class="eyebrow">निवड करण्यात मदत हवी आहे?</div>
-
-<h2 style="color:white">
-आम्ही तुमच्या एका मेसेजवर उपलब्ध आहोत.
-</h2>
-
-<p>
-तुम्हाला कोणता प्रकार, साइज आणि डिझाईन हवे आहे ते सांगा.
-</p>
-
-<a class="btn"
-href="https://wa.me/919764707673"
-target="_blank" rel="noopener">
-WhatsApp वर बोला
-</a>
-
-</div>
-</div>
+<section class="section">
+  <div class="banner">
+    <h2>॥ श्री स्वामी समर्थ ॥</h2>
+    <p>आपल्या विश्वासाचे आणि आवडीचे फुटवेअर शॉप!</p>
+  </div>
 </section>
 
-<section id="contact" class="band">
-<div class="wrap">
-
-<div class="section-head">
-<div class="eyebrow">आमच्याशी संपर्क साधा</div>
-<h2>दुकानाला भेट द्या किंवा मेसेज करा</h2>
-</div>
-
-<div class="contact">
-
-<div class="contact-card">
-
-<h3>श्री समर्थ फुटवेअर</h3>
-
-<p>
-नेताजी मार्केट, गणेश बुक डेपो जवळ,<br>
-यवतमाळ, महाराष्ट्र ४४५००१
-</p>
-
-<a href="https://www.google.com/maps/search/?api=1&query=Netaji+Market+near+Ganesh+Book+Depot+Yavatmal+445001"
-target="_blank" rel="noopener">
-Google Maps वर लोकेशन पाहा →
-</a>
-
-<p>
-फोन / WhatsApp<br>
-<a href="tel:+919764707673">+९१ ९७६४७ ०७६७३</a>
-</p>
-
-</div>
-
-<div class="contact-card">
-
-<h3>चौकशी करायची आहे?</h3>
-
-<p>
-पादत्राणांचा प्रकार, साइज आणि आवडता रंग आम्हाला पाठवा.
-उपलब्धता आणि किंमत तपासण्यात आम्ही मदत करू.
-</p>
-
-<a class="btn"
-href="https://wa.me/919764707673?text=Namaskar%20Shree%20Samarth%20Footwear%2C%20mala%20chaukashi%20karaychi%20aahe."
-target="_blank" rel="noopener">
-चौकशी सुरू करा
-</a>
-
-</div>
-</div>
-</div>
+<section class="section" id="about">
+  <h2 class="section-title">आमच्याबद्दल</h2>
+  <div class="about">
+    <p><b>श्री समर्थ फुटवेअर</b> येथे पुरुष, महिला आणि मुलांसाठी विविध प्रकारचे पादत्राणे उपलब्ध आहेत. आपल्या आवडीनुसार आणि गरजेनुसार योग्य फुटवेअर निवडा.</p>
+  </div>
 </section>
 
-</main>
-
-<footer>
-<div class="wrap foot">
-<span>© <span id="year"></span> श्री समर्थ फुटवेअर</span>
-<span>यवतमाळ, महाराष्ट्र · सर्व हक्क राखीव</span>
-</div>
+<footer id="contact">
+  <h2>श्री समर्थ फुटवेअर</h2>
+  <p>यवतमाळ, महाराष्ट्र</p>
+  <p>दुकानाची वेळ व संपर्क माहितीसाठी WhatsApp करा.</p>
+  <p>© 2026 श्री समर्थ फुटवेअर. सर्व हक्क राखीव.</p>
 </footer>
 
-<a class="wa-float"
-href="https://wa.me/919764707673"
-target="_blank" rel="noopener">
-WhatsApp
-</a>
-
 <script>
-document.getElementById('year').textContent =
-new Date().getFullYear();
+// तुमचा 10 अंकी WhatsApp नंबर येथे टाका.
+// उदाहरण: 919876543210
+const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+
+document.querySelectorAll(".order").forEach(button => {
+  button.addEventListener("click", function(e) {
+    e.preventDefault();
+    if (WHATSAPP_NUMBER.includes("X")) {
+      alert("कृपया आधी WhatsApp नंबर कोडमध्ये टाका.");
+      return;
+    }
+    const name = this.parentElement.querySelector("h3").innerText;
+    const message = encodeURIComponent("नमस्कार, मला " + name + " बद्दल माहिती हवी आहे.");
+    window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + message, "_blank");
+  });
+});
 </script>
+
+<a class="whatsapp" href="#contact">WhatsApp</a>
 
 </body>
 </html>
