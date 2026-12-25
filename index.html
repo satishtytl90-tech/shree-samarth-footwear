@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover men's, women's and kids' footwear at Shree Samarth Footwear, Yavatmal. Browse styles and order on WhatsApp.">
+  <meta name="theme-color" content="#17211d">
+  <title>Shree Samarth Footwear | Yavatmal</title>
+  <style>
+    :root{--ink:#17211d;--muted:#66716b;--cream:#f6f4ee;--paper:#fffefa;--accent:#c77b45;--line:#e7e3d9}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+    header{background:var(--ink);color:white;position:sticky;top:0;z-index:10}
+    .nav{min-height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+    .brand{font-weight:800;letter-spacing:.2px;font-size:18px}.brand small{display:block;color:#d7b18f;font-size:10px;letter-spacing:2px;margin-top:4px}
+    nav{display:flex;gap:24px;font-size:13px;color:#e4e8e4}nav a:hover{color:#e8ad7b}
+    .btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:13px 20px;background:var(--accent);color:white;font-weight:700;font-size:13px;cursor:pointer}
+    .btn.outline{background:transparent;border:1px solid rgba(255,255,255,.4)}.menu{display:none}
+    .hero{background:linear-gradient(110deg,#17211d 0%,#26372f 62%,#435144 100%);color:white;padding:76px 0 70px;overflow:hidden}
+    .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:40px}
+    .eyebrow{color:#e6ae7d;text-transform:uppercase;letter-spacing:2.4px;font-size:11px;font-weight:700}
+    h1{font-size:clamp(40px,6vw,68px);line-height:1.02;letter-spacing:-2.5px;margin:16px 0}
+    .hero p{color:#d4ddd6;line-height:1.7;max-width:480px;font-size:16px}
+    .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
+    .visual{height:360px;border-radius:26px;background:linear-gradient(0deg,#17211d55,#17211d22),url('https://images.unsplash.com/photo-1638984498411-345388047a8e?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=85&w=1600' ) center/cover;position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .visual:before{content:none}
+    .visual:after{content:none}
+    .visual span{position:relative;z-index:1;margin-top:20px;color:white;text-shadow:0 2px 12px #000;font-size:12px;font-weight:800;letter-spacing:3px}
+    section{padding:68px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:28px}
+    h2{font-size:clamp(27px,4vw,38px);letter-spacing:-1px;margin:8px 0}.sub{color:var(--muted);line-height:1.65;margin:0}
+    .categories{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .category{min-height:290px;border-radius:20px;padding:16px;background:var(--paper);border:1px solid var(--line);display:flex;flex-direction:column;justify-content:space-between}
+    .category .symbol{font-size:0;width:100%;height:145px;border-radius:14px;background-size:cover;background-position:center;margin-bottom:16px}.category h3{margin:15px 0 5px;font-size:20px}.category p{margin:0;color:var(--muted);font-size:13px}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+    .product{background:var(--paper);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+    .product-art{height:210px;display:flex;align-items:center;justify-content:center;font-size:0;background-size:cover;background-position:center}
+    .product:nth-child(2) .product-art{background-size:cover;background-position:center}
+    .product:nth-child(3) .product-art{background-size:cover;background-position:center}
+    .product-info{padding:18px}.tag{font-size:10px;text-transform:uppercase;letter-spacing:1.4px;color:#a76337;font-weight:800}
+    .product h3{margin:8px 0;font-size:17px}.product p{font-size:12px;color:var(--muted);line-height:1.5;margin:0 0 15px}
+    .order{font-size:12px;font-weight:800;color:#3d7254}
+    .band{background:#e9e5da}.band-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:center}
+    .band-card{background:var(--ink);color:white;border-radius:22px;padding:30px}.band-card p{color:#d0d8d1;line-height:1.7}
+    .contact{display:grid;grid-template-columns:1fr 1fr;gap:25px}.contact-card{background:var(--paper);border:1px solid var(--line);border-radius:20px;padding:26px}
+    .contact-card p{color:var(--muted);line-height:1.7}.contact-card a{color:#39734f;font-weight:700}
+    footer{background:var(--ink);color:#dce3dd;padding:28px 0;font-size:12px}.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+    .wa-float{position:fixed;right:18px;bottom:18px;z-index:20;border-radius:50px;padding:15px 19px;background:#218c58;color:white;font-size:13px;font-weight:800;box-shadow:0 8px 24px #0003}
+    @media(max-width:760px){nav{display:none}.menu{display:inline-flex}.hero{padding:54px 0}.hero-grid,.band-grid,.contact{grid-template-columns:1fr}.visual{height:250px}.categories,.products{grid-template-columns:1fr 1fr}.section-head{align-items:start;flex-direction:column}}
+    @media(max-width:480px){.categories,.products{grid-template-columns:1fr}.nav{min-height:64px}.brand{font-size:16px}.hero p{font-size:14px}}
+  </style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#home">SHREE SAMARTH FOOTWEAR<small>STEP INTO COMFORT · YAVATMAL</small></a>
+    <nav><a href="#collections">Collections</a><a href="#featured">Featured</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
+    <a class="btn menu" href="#contact">Contact</a>
+  </div>
+</header>
+<main>
+  <section class="hero" id="home">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Your everyday footwear destination</div>
+        <h1>Find your<br>perfect step.</h1>
+        <p>Explore footwear for men, women and kids at Shree Samarth Footwear, Yavatmal. Find a style you love and place your enquiry directly on WhatsApp.</p>
+        <div class="actions"><a class="btn" href="#collections">Explore collections</a><a class="btn outline" href="https://wa.me/919764707673?text=Hello%20Shree%20Samarth%20Footwear%2C%20I%20would%20like%20to%20know%20about%20your%20collection." target="_blank" rel="noopener">WhatsApp us</a></div>
+      </div>
+      <div class="visual" aria-label="Footwear-inspired display"><span>WALK WITH CONFIDENCE</span></div>
+    </div>
+  </section>
+  <section id="collections">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Shop by category</div><h2>Made for every step</h2><p class="sub">A collection for the whole family.</p></div></div>
+      <div class="categories">
+        <article class="category"><div class="symbol" role="img" aria-label="Men footwear" style="background-image:url('https://images.unsplash.com/photo-1680204101678-01741d4d4a2a?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200' )"></div><div><h3>Men</h3><p>Everyday, formal and casual styles.</p></div></article>
+        <article class="category"><div class="symbol" role="img" aria-label="Women footwear" style="background-image:url('https://images.unsplash.com/photo-1660632530070-1f543fd36fb2?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200')"></div><div><h3>Women</h3><p>Comfortable and stylish footwear.</p></div></article>
+        <article class="category"><div class="symbol" role="img" aria-label="Kids footwear" style="background-image:url('https://images.unsplash.com/photo-1668706976931-52bac93e9d1b?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200')"></div><div><h3>Kids</h3><p>Play-ready styles for little feet.</p></div></article>
+      </div>
+    </div>
+  </section>
+  <section id="featured" class="band">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Explore the range</div><h2>Popular picks</h2><p class="sub">Illustrative footwear photos. Ask us for actual available designs, sizes and prices.</p></div></div>
+      <div class="products">
+        <article class="product"><div class="product-art" role="img" aria-label="Casual sneakers" style="background-image:url('https://images.unsplash.com/photo-1680204101678-01741d4d4a2a?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200')"></div><div class="product-info"><div class="tag">Men · Casual</div><h3>Everyday Sneakers</h3><p>Versatile styles for daily wear and outings.</p><a class="order" href="https://wa.me/919764707673?text=Hello%2C%20please%20share%20men%27s%20sneaker%20designs%2C%20sizes%20and%20prices." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div></article>
+        <article class="product"><div class="product-art" role="img" aria-label="Women footwear" style="background-image:url('https://images.unsplash.com/photo-1660632530070-1f543fd36fb2?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200')"></div><div class="product-info"><div class="tag">Women · Comfort</div><h3>Daily Wear Flats</h3><p>Easy-to-wear options for everyday comfort.</p><a class="order" href="https://wa.me/919764707673?text=Hello%2C%20please%20share%20women%27s%20flats%20designs%2C%20sizes%20and%20prices." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div></article>
+        <article class="product"><div class="product-art" role="img" aria-label="Kids footwear" style="background-image:url('https://images.unsplash.com/photo-1668706976931-52bac93e9d1b?auto=format&fit=crop&fm=jpg&ixlib=rb-4.1.0&q=80&w=1200')"></div><div class="product-info"><div class="tag">Kids · Active</div><h3>Kids' Footwear</h3><p>Ask about available sizes and colourful designs.</p><a class="order" href="https://wa.me/919764707673?text=Hello%2C%20please%20share%20kids%27%20footwear%20designs%2C%20sizes%20and%20prices." target="_blank" rel="noopener">Enquire on WhatsApp →</a></div></article>
+      </div>
+    </div>
+  </section>
+  <section id="about">
+    <div class="wrap band-grid">
+      <div><div class="eyebrow">Welcome to our store</div><h2>Good footwear.<br>Better everyday.</h2><p class="sub">Shree Samarth Footwear brings together footwear choices for men, women and kids. Visit our store in Yavatmal or contact us to check the latest collection, availability and pricing.</p></div>
+      <div class="band-card"><div class="eyebrow">Need help choosing?</div><h2 style="color:white">We're one message away.</h2><p>Tell us the category, size and style you are looking for. Our team can help you with available options.</p><a class="btn" href="https://wa.me/919764707673?text=Hello%20Shree%20Samarth%20Footwear%2C%20I%20need%20help%20choosing%20footwear." target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+    </div>
+  </section>
+  <section id="contact" class="band">
+    <div class="wrap">
+      <div class="section-head"><div><div class="eyebrow">Get in touch</div><h2>Visit or message us</h2><p class="sub">We'd be happy to help you find the right pair.</p></div></div>
+      <div class="contact">
+        <div class="contact-card"><h3>Shree Samarth Footwear</h3><p>Netaji Market, near Ganesh Book Depot,<br>Yavatmal, Maharashtra 445001<br><a href="https://www.google.com/maps/search/?api=1&query=Netaji+Market+near+Ganesh+Book+Depot+Yavatmal+445001" target="_blank" rel="noopener">Find us on Google Maps →</a></p><p>Phone / WhatsApp<br><a href="tel:+919764707673">+91 97647 07673</a></p><a href="https://wa.me/919764707673" target="_blank" rel="noopener">Message on WhatsApp →</a></div>
+        <div class="contact-card"><h3>Want to place an enquiry?</h3><p>Send us the footwear type, size and any preferred colour. We will help you check availability and price.</p><a class="btn" href="https://wa.me/919764707673?text=Hello%20Shree%20Samarth%20Footwear%2C%20I%20would%20like%20to%20place%20an%20enquiry." target="_blank" rel="noopener">Start an enquiry</a></div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Shree Samarth Footwear</span><span>Yavatmal, Maharashtra · All rights reserved</span></div></footer>
+<a class="wa-float" href="https://wa.me/919764707673" target="_blank" rel="noopener">WhatsApp</a>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
