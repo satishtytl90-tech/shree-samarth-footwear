@@ -6,190 +6,401 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#f5c928">
 <meta name="description" content="श्री समर्थ फुटवेअर, यवतमाळ. पुरुष, महिला आणि मुलांसाठी आकर्षक पादत्राणे.">
+
 <title>श्री समर्थ फुटवेअर | Yavatmal</title>
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&family=Tiro+Devanagari+Marathi&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Mukta:wght@400;500;600;700;800&family=Tiro+Devanagari+Marathi&family=Yatra+One&display=swap" rel="stylesheet">
 
 <style>
 :root {
   --yellow:#f5c928;
-  --gold:#d5a500;
+  --gold:#c99600;
+  --light-gold:#ffe99a;
   --cream:#fff9df;
   --white:#ffffff;
-  --text:#4b3900;
+  --text:#493900;
+  --border:#efd98b;
 }
-* {box-sizing:border-box;margin:0;padding:0}
+
+* {
+  box-sizing:border-box;
+  margin:0;
+  padding:0;
+}
+
+html { scroll-behavior:smooth; }
+
 body {
   font-family:'Mukta',sans-serif;
-  background:#fffdf5;
+  background:#fffdf6;
   color:var(--text);
 }
-a {text-decoration:none;color:inherit}
-header {
+
+a { text-decoration:none; color:inherit; }
+img { display:block; max-width:100%; }
+
+.topbar {
   background:var(--yellow);
-  padding:14px 6%;
+  text-align:center;
+  padding:8px;
+  font-size:14px;
+  font-weight:700;
+}
+
+header {
+  background:white;
+  padding:12px 5%;
   display:flex;
   justify-content:space-between;
   align-items:center;
+  gap:15px;
   flex-wrap:wrap;
-  gap:12px;
-  box-shadow:0 3px 12px #b58b0030;
+  border-bottom:2px solid var(--border);
+  box-shadow:0 3px 12px #b58b0020;
   position:sticky;
   top:0;
-  z-index:10;
+  z-index:100;
 }
-.logo {
-  font-family:'Tiro Devanagari Marathi',serif;
-  font-size:25px;
-  font-weight:bold;
+
+.brand {
+  display:flex;
+  align-items:center;
 }
-.logo span {color:#fff}
-nav {display:flex;gap:20px;flex-wrap:wrap}
-nav a {font-weight:700;font-size:15px}
-nav a:hover {color:white}
+
+.brand-logo {
+  width:250px;
+  max-width:42vw;
+  height:auto;
+  object-fit:contain;
+}
+
+.brand-name {
+  font-family:'Yatra One',serif;
+  font-size:24px;
+  color:#b18400;
+  text-shadow:1px 1px 0 #ffe99a;
+}
+
+nav {
+  display:flex;
+  gap:18px;
+  align-items:center;
+  flex-wrap:wrap;
+}
+
+nav a {
+  font-weight:700;
+  font-size:15px;
+}
+
+nav a:hover { color:#c29300; }
+
+.btn {
+  display:inline-block;
+  background:linear-gradient(135deg,#f5c928,#d5a500);
+  color:#493900;
+  padding:11px 22px;
+  border-radius:30px;
+  font-weight:800;
+  border:1px solid #c99600;
+  cursor:pointer;
+  transition:.25s;
+  font-family:inherit;
+}
+
+.btn:hover {
+  background:#e2b400;
+  transform:translateY(-2px);
+}
+
 .hero {
-  padding:55px 7%;
-  min-height:370px;
+  width:92%;
+  margin:25px auto;
+  min-height:390px;
+  padding:45px;
   display:grid;
   grid-template-columns:1fr 1fr;
   align-items:center;
   gap:30px;
-  background:linear-gradient(120deg,#fff4b5,#ffffff);
+  background:linear-gradient(120deg,#fff0a6,#ffffff);
+  border:1px solid var(--border);
+  border-radius:22px;
 }
+
+.hero-tag {
+  display:inline-block;
+  background:white;
+  color:#a87900;
+  border:1px solid #edce63;
+  padding:7px 16px;
+  border-radius:30px;
+  font-weight:800;
+  font-size:12px;
+  margin-bottom:16px;
+}
+
 .hero h1 {
-  font-family:'Tiro Devanagari Marathi',serif;
-  font-size:clamp(30px,5vw,48px);
+  font-family:'Yatra One',serif;
+  font-size:clamp(29px,4vw,46px);
   line-height:1.5;
   margin-bottom:15px;
 }
-.hero h1 span {color:#c29300}
-.hero p {font-size:17px;margin-bottom:22px}
+
+.hero h1 span { color:#bd8d00; }
+
+.hero p {
+  font-size:17px;
+  margin-bottom:24px;
+  line-height:1.8;
+}
+
 .hero img {
   width:100%;
-  max-height:310px;
+  height:300px;
   object-fit:cover;
-  border-radius:22px;
+  border-radius:20px;
   border:5px solid #edc43b;
 }
-.btn {
-  display:inline-block;
-  background:var(--gold);
-  color:white;
-  padding:12px 25px;
-  border-radius:30px;
-  font-weight:800;
-  border:0;
-  cursor:pointer;
-  font-family:inherit;
-}
-.btn:hover {background:#b78c00}
-.section {padding:45px 6%}
+
+.section { padding:45px 5%; }
+
 .section-title {
   text-align:center;
-  font-family:'Tiro Devanagari Marathi',serif;
-  font-size:30px;
-  margin-bottom:28px;
+  font-family:'Yatra One',serif;
+  font-size:29px;
+  margin-bottom:10px;
 }
-.section-title span {color:#c29300}
+
+.section-title span { color:#c29300; }
+
+.section-subtitle {
+  text-align:center;
+  color:#806d3d;
+  margin-bottom:28px;
+  font-size:15px;
+}
+
 .categories {
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:20px;
+  gap:22px;
 }
+
 .category {
   background:white;
-  border:1px solid #f0d77c;
+  border:1px solid var(--border);
   border-radius:18px;
   overflow:hidden;
   text-align:center;
   box-shadow:0 4px 15px #a27c0015;
+  transition:.25s;
 }
+
+.category:hover {
+  transform:translateY(-5px);
+  box-shadow:0 8px 20px #a27c0030;
+}
+
 .category img {
   width:100%;
-  height:180px;
+  height:200px;
   object-fit:cover;
 }
-.category h3 {padding:14px;font-size:20px}
+
+.category h3 {
+  padding:15px;
+  font-size:20px;
+}
+
 .products {
   display:grid;
   grid-template-columns:repeat(3,1fr);
-  gap:20px;
+  gap:22px;
 }
+
 .product {
   background:white;
   border-radius:18px;
   overflow:hidden;
-  border:1px solid #eed77f;
+  border:1px solid var(--border);
   box-shadow:0 5px 18px #8b6b0015;
   text-align:center;
   padding-bottom:18px;
+  transition:.25s;
 }
+
+.product:hover {
+  transform:translateY(-5px);
+  box-shadow:0 8px 22px #8b6b0025;
+}
+
 .product img {
   width:100%;
-  height:210px;
+  height:220px;
   object-fit:cover;
+  background:#fff8df;
 }
-.product h3 {margin:12px 5px 5px}
-.price {font-size:20px;color:#bd8d00;font-weight:800}
-.product .btn {margin-top:12px}
-.banner {
-  background:var(--yellow);
-  padding:35px 20px;
-  text-align:center;
-  border-radius:18px;
+
+.product h3 {
+  margin:13px 5px 5px;
+  font-size:19px;
 }
-.banner h2 {
-  font-family:'Tiro Devanagari Marathi',serif;
-  font-size:29px;
-}
-.about {
-  text-align:center;
-  max-width:750px;
-  margin:auto;
-  line-height:1.9;
+
+.price {
   font-size:17px;
+  color:#bd8d00;
+  font-weight:800;
+  margin:7px 0;
 }
-footer {
-  background:#fff0a8;
+
+.product .btn { margin-top:10px; }
+
+.devotional {
+  width:92%;
+  margin:20px auto;
+  padding:32px 15px;
   text-align:center;
-  padding:28px 15px;
+  background:linear-gradient(120deg,#fff1a8,#fffdf3,#ffe99a);
+  border:1px solid #e7c65e;
+  border-radius:20px;
+}
+
+.devotional h2 {
+  font-family:'Yatra One',serif;
+  font-size:clamp(25px,4vw,38px);
+  color:#b08000;
+  margin-bottom:10px;
+}
+
+.decoration {
+  color:#c99b20;
+  font-size:25px;
+  letter-spacing:5px;
+  margin:12px 0;
+}
+
+.devotional p { font-size:15px; }
+
+.about {
+  background:#fff9df;
+  border-radius:18px;
+  padding:35px;
+  max-width:850px;
+  margin:auto;
+  text-align:center;
+  line-height:2;
+  font-size:17px;
+  border:1px solid var(--border);
+}
+
+.contact {
+  text-align:center;
+  padding:40px 15px;
+}
+
+.contact p {
+  margin:8px;
+  font-size:16px;
+}
+
+.contact a.email {
+  color:#9c7300;
+  text-decoration:underline;
+}
+
+.contact-actions {
+  display:flex;
+  justify-content:center;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:20px;
+}
+
+footer {
+  background:#f5df8a;
+  text-align:center;
+  padding:25px 15px;
   line-height:2;
 }
+
+footer h2 {
+  font-family:'Yatra One',serif;
+  font-size:24px;
+  color:#795800;
+}
+
 .whatsapp {
   position:fixed;
   right:18px;
   bottom:20px;
   background:#20b65a;
   color:white;
-  padding:13px 18px;
+  padding:13px 19px;
   border-radius:35px;
   font-weight:800;
-  z-index:20;
-  box-shadow:0 3px 12px #0002;
+  z-index:200;
+  box-shadow:0 4px 15px #0003;
 }
-@media(max-width:700px) {
-  header {justify-content:center;text-align:center}
-  nav {justify-content:center;gap:13px}
-  .hero {grid-template-columns:1fr;text-align:center;padding:35px 6%}
-  .hero img {max-height:230px}
-  .categories,.products {grid-template-columns:repeat(2,1fr);gap:12px}
-  .category img {height:130px}
-  .product img {height:140px}
-  .section {padding:35px 4%}
-  .logo {font-size:22px}
+
+.whatsapp:hover { background:#128c43; }
+
+@media(max-width:850px) {
+  header { justify-content:center; }
+  .brand-logo { width:220px; max-width:75vw; }
+  nav { justify-content:center; gap:14px; }
+  .hero {
+    grid-template-columns:1fr;
+    text-align:center;
+    padding:30px;
+  }
+  .hero img { height:240px; }
+  .products { grid-template-columns:repeat(2,1fr); gap:13px; }
 }
-@media(max-width:390px) {
-  .categories,.products {grid-template-columns:1fr}
-  .category img,.product img {height:200px}
+
+@media(max-width:480px) {
+  .topbar { font-size:12px; }
+  .brand-name { font-size:20px; }
+  nav a { font-size:13px; }
+  .hero { padding:25px 18px; }
+  .hero h1 { font-size:29px; }
+  .hero p { font-size:15px; }
+  .hero img { height:210px; }
+  .section { padding:32px 4%; }
+  .section-title { font-size:25px; }
+  .products { gap:10px; }
+  .product img { height:145px; }
+  .product h3 { font-size:15px; }
+  .product .btn { padding:9px 12px; font-size:13px; }
+  .categories { grid-template-columns:1fr; }
+  .category img { height:190px; }
+  .about { padding:22px 15px; font-size:15px; }
+  .whatsapp { right:12px; bottom:15px; padding:11px 15px; }
 }
 </style>
 </head>
 
 <body>
 
+<div class="topbar">
+  ✨ श्री समर्थ फुटवेअरमध्ये आपले हार्दिक स्वागत! ✨
+</div>
+
 <header>
-  <div class="logo">॥ श्री समर्थ <span>फुटवेअर</span> ॥</div>
+
+  <div class="brand">
+    <!-- लोगो अपलोड केल्यास खालील image वापरा -->
+    <img src="assets/samarth-logo.png"
+         alt="श्री समर्थ फुटवेअर"
+         class="brand-logo"
+         onerror="this.style.display='none';document.getElementById('fallbackLogo').style.display='block';">
+
+    <div class="brand-name" id="fallbackLogo" style="display:none;">
+      ॥ श्री समर्थ फुटवेअर ॥
+    </div>
+  </div>
+
   <nav>
     <a href="#home">होम</a>
     <a href="#categories">कलेक्शन</a>
@@ -197,125 +408,235 @@ footer {
     <a href="#about">आमच्याबद्दल</a>
     <a href="#contact">संपर्क</a>
   </nav>
+
+  <a href="#products" class="btn">Shop Now</a>
+
 </header>
 
 <section class="hero" id="home">
+
   <div>
-    <h1>तुमच्या प्रत्येक पावलाला <span>नवी स्टाईल!</span></h1>
-    <p>पुरुष, महिला आणि मुलांसाठी सुंदर, आरामदायी आणि आकर्षक पादत्राणे.</p>
+    <span class="hero-tag">PREMIUM FOOTWEAR COLLECTION</span>
+
+    <h1>
+      तुमच्या प्रत्येक पावलाला
+      <span>नवी स्टाईल!</span>
+    </h1>
+
+    <p>
+      पुरुष, महिला आणि मुलांसाठी सुंदर,
+      आरामदायी आणि आकर्षक पादत्राणे.
+    </p>
+
     <a href="#products" class="btn">कलेक्शन पाहा →</a>
   </div>
-  <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900" alt="Premium Shoes">
+
+  <img
+    src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=900"
+    alt="Premium footwear">
+
 </section>
 
 <section class="section" id="categories">
+
   <h2 class="section-title">आमचे <span>कलेक्शन</span></h2>
+
+  <p class="section-subtitle">
+    प्रत्येकासाठी खास आणि आकर्षक फुटवेअर
+  </p>
+
   <div class="categories">
+
     <div class="category">
-      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Men shoes">
-      <h3>पुरुषांचे शूज</h3>
+      <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600"
+           alt="Men footwear">
+      <h3>पुरुषांचे फुटवेअर</h3>
     </div>
+
     <div class="category">
-      <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Women shoes">
+      <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600"
+           alt="Women footwear">
       <h3>महिलांचे फुटवेअर</h3>
     </div>
+
     <div class="category">
-      <img src="https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=600" alt="Kids shoes">
-      <h3>मुलांचे शूज</h3>
+      <img src="https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=600"
+           alt="Kids footwear">
+      <h3>मुलांचे फुटवेअर</h3>
     </div>
+
   </div>
 </section>
 
 <section class="section" id="products">
+
   <h2 class="section-title">लोकप्रिय <span>उत्पादने</span></h2>
+
+  <p class="section-subtitle">
+    तुमच्या आवडीचे फुटवेअर निवडा
+  </p>
+
   <div class="products">
 
     <div class="product">
       <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600" alt="Sports shoes">
       <h3>स्पोर्ट्स शूज</h3>
       <p class="price">किंमत दुकानात विचारा</p>
-      <a class="btn order" href="#">ऑर्डर करा</a>
+      <a class="btn order" href="#" data-product="स्पोर्ट्स शूज">ऑर्डर करा</a>
     </div>
 
     <div class="product">
-      <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Ladies footwear">
+      <img src="https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600" alt="Ladies sandals">
       <h3>लेडीज सँडल</h3>
       <p class="price">किंमत दुकानात विचारा</p>
-      <a class="btn order" href="#">ऑर्डर करा</a>
+      <a class="btn order" href="#" data-product="लेडीज सँडल">ऑर्डर करा</a>
     </div>
 
     <div class="product">
       <img src="https://images.unsplash.com/photo-1514989940723-e8e51635b782?w=600" alt="Casual shoes">
       <h3>कॅज्युअल शूज</h3>
       <p class="price">किंमत दुकानात विचारा</p>
-      <a class="btn order" href="#">ऑर्डर करा</a>
+      <a class="btn order" href="#" data-product="कॅज्युअल शूज">ऑर्डर करा</a>
     </div>
 
     <div class="product">
       <img src="https://images.unsplash.com/photo-1460353581641-37baddab0fa2?w=600" alt="Sneakers">
       <h3>फॅशन स्नीकर्स</h3>
       <p class="price">किंमत दुकानात विचारा</p>
-      <a class="btn order" href="#">ऑर्डर करा</a>
+      <a class="btn order" href="#" data-product="फॅशन स्नीकर्स">ऑर्डर करा</a>
     </div>
 
     <div class="product">
-      <img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?w=600" alt="Shoes">
+      <img src="https://images.unsplash.com/photo-1560343090-f0409e92791a?w=600" alt="Kids footwear">
       <h3>किड्स फुटवेअर</h3>
       <p class="price">किंमत दुकानात विचारा</p>
-      <a class="btn order" href="#">ऑर्डर करा</a>
+      <a class="btn order" href="#" data-product="किड्स फुटवेअर">ऑर्डर करा</a>
     </div>
 
     <div class="product">
       <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=600" alt="Casual sneakers">
       <h3>कॅज्युअल स्नीकर्स</h3>
       <p class="price">किंमत दुकानात विचारा</p>
-      <a class="btn order" href="#">ऑर्डर करा</a>
+      <a class="btn order" href="#" data-product="कॅज्युअल स्नीकर्स">ऑर्डर करा</a>
     </div>
 
   </div>
 </section>
 
-<section class="section">
-  <div class="banner">
-    <h2>॥ श्री स्वामी समर्थ ॥</h2>
-    <p>आपल्या विश्वासाचे आणि आवडीचे फुटवेअर शॉप!</p>
-  </div>
+<!-- देवाच्या नावाजवळ शूज नाहीत -->
+
+<section class="devotional">
+
+  <div class="decoration">✧ ❀ ✧</div>
+
+  <h2>॥ श्री स्वामी समर्थ ॥</h2>
+
+  <p>
+    श्री स्वामी समर्थ महाराजांचा आशीर्वाद
+    सदैव आपल्या पाठीशी राहो.
+  </p>
+
+  <div class="decoration">✧ ❀ ✧</div>
+
 </section>
 
 <section class="section" id="about">
+
   <h2 class="section-title">आमच्याबद्दल</h2>
+
   <div class="about">
-    <p><b>श्री समर्थ फुटवेअर</b> येथे पुरुष, महिला आणि मुलांसाठी विविध प्रकारचे पादत्राणे उपलब्ध आहेत. आपल्या आवडीनुसार आणि गरजेनुसार योग्य फुटवेअर निवडा.</p>
+    <p>
+      <b>श्री समर्थ फुटवेअर</b> येथे पुरुष,
+      महिला आणि मुलांसाठी विविध प्रकारचे
+      पादत्राणे उपलब्ध आहेत.
+
+      आपल्या आवडीनुसार आणि गरजेनुसार
+      योग्य फुटवेअर निवडा.
+
+      आपला विश्वास आणि समाधान हेच आमचे ध्येय आहे.
+    </p>
   </div>
+
 </section>
 
-<footer id="contact">
-  <h2>श्री समर्थ फुटवेअर</h2>
+<section class="contact" id="contact">
+
+  <h2 class="section-title">आमच्याशी <span>संपर्क साधा</span></h2>
+
+  <p><b>श्री समर्थ फुटवेअर</b></p>
   <p>यवतमाळ, महाराष्ट्र</p>
-  <p>दुकानाची वेळ व संपर्क माहितीसाठी WhatsApp करा.</p>
+
+  <p>
+    मोबाइल:
+    <a href="tel:+919764707673">9764707673</a>
+  </p>
+
+  <p>
+    ई-मेल:
+    <a class="email" href="mailto:ravibarwe44@gmail.com">
+      ravibarwe44@gmail.com
+    </a>
+  </p>
+
+  <div class="contact-actions">
+    <a class="btn" href="https://wa.me/919764707673" target="_blank" rel="noopener">
+      WhatsApp वर संपर्क करा
+    </a>
+
+    <a class="btn" href="mailto:ravibarwe44@gmail.com">
+      ई-मेल पाठवा
+    </a>
+  </div>
+
+</section>
+
+<footer>
+
+  <h2>श्री समर्थ फुटवेअर</h2>
+
+  <p>Quality • Comfort • Style</p>
+
+  <p>यवतमाळ, महाराष्ट्र</p>
+
   <p>© 2026 श्री समर्थ फुटवेअर. सर्व हक्क राखीव.</p>
+
 </footer>
 
+<a class="whatsapp"
+   href="https://wa.me/919764707673"
+   target="_blank"
+   rel="noopener">
+  WhatsApp
+</a>
+
 <script>
-// तुमचा 10 अंकी WhatsApp नंबर येथे टाका.
-// उदाहरण: 919876543210
-const WHATSAPP_NUMBER = "91XXXXXXXXXX";
+
+const WHATSAPP_NUMBER = "919764707673";
 
 document.querySelectorAll(".order").forEach(button => {
-  button.addEventListener("click", function(e) {
-    e.preventDefault();
-    if (WHATSAPP_NUMBER.includes("X")) {
-      alert("कृपया आधी WhatsApp नंबर कोडमध्ये टाका.");
-      return;
-    }
-    const name = this.parentElement.querySelector("h3").innerText;
-    const message = encodeURIComponent("नमस्कार, मला " + name + " बद्दल माहिती हवी आहे.");
-    window.open("https://wa.me/" + WHATSAPP_NUMBER + "?text=" + message, "_blank");
-  });
-});
-</script>
 
-<a class="whatsapp" href="#contact">WhatsApp</a>
+  button.addEventListener("click", function(event) {
+
+    event.preventDefault();
+
+    const product = this.dataset.product;
+
+    const message = encodeURIComponent(
+      "नमस्कार, मला " + product +
+      " बद्दल माहिती आणि किंमत जाणून घ्यायची आहे."
+    );
+
+    window.open(
+      "https://wa.me/" + WHATSAPP_NUMBER +
+      "?text=" + message,
+      "_blank"
+    );
+
+  });
+
+});
+
+</script>
 
 </body>
 </html>
