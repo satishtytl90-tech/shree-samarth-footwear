@@ -136,8 +136,7 @@
     .contact-footer-grid>div+div{border-left:1px solid #d7a04b}
     .contact-footer-brand img{width:82px;height:82px;object-fit:contain;border-radius:50%;background:#fff8ed;border:2px solid #f2c46c;margin-bottom:8px}
     .contact-footer-brand h2{font-family:'Noto Serif Devanagari',serif;font-weight:800;color:#ffd27c;font-size:clamp(25px,3vw,34px);margin:0}
-    .contact-footer-brand h3{font-family:'Noto Serif Devanagari',serif;font-weight:800;font-size:18px;letter-spacing:0;margin:4px 0 12px;color:#5a1800}
-    .contact-footer-grid h3{display:inline-block;background:linear-gradient(135deg,#ffe6a0,#d99a25);color:#5a1800;padding:9px 20px;border-radius:22px;font-size:18px;margin-bottom:18px}
+        .contact-footer-grid h3{display:inline-block;background:linear-gradient(135deg,#ffe6a0,#d99a25);color:#5a1800;padding:9px 20px;border-radius:22px;font-size:18px;margin-bottom:18px}
     .contact-footer-grid p{color:#fff1d2;margin:7px 0;line-height:1.6;font-size:14px}
     .contact-footer-grid a{color:#fff1d2;text-decoration:none;font-weight:600}
     .contact-footer-social{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:10px}
@@ -176,6 +175,42 @@
     .feedback-submit{border:0;border-radius:8px;background:linear-gradient(135deg,#a70716,#72000b);color:#fff;padding:14px 18px;font:inherit;font-weight:700;cursor:pointer;margin-top:5px}
     .feedback-form small{font-size:11px;color:#766958;text-align:center}
 
+
+    /* MOBILE CONTACT PAGE POLISH */
+    .contact-extra-card{box-shadow:0 6px 20px rgba(90,45,10,.06)}
+    .contact-extra-card h2{font-family:'Noto Sans Devanagari',sans-serif;font-weight:800;line-height:1.3}
+    .extra-kicker{font-family:'Poppins',sans-serif;letter-spacing:1.4px}
+    .location-art strong{font-family:'Noto Serif Devanagari',serif;font-size:17px;font-weight:800;letter-spacing:0}
+    .location-art small{font-size:12px;line-height:1.5}
+    .feedback-form label{font-size:14px}
+    .feedback-form input,.feedback-form select,.feedback-form textarea{font-size:15px;min-height:46px}
+    .feedback-form textarea{min-height:116px}
+    .feedback-submit{min-height:48px;font-size:14px}
+    .faq-extra summary{font-size:14px;line-height:1.55;padding:2px 0}
+    .faq-extra details p{font-size:14px;line-height:1.75}
+    .contact-footer-brand h2{font-family:'Noto Serif Devanagari',serif;font-size:clamp(25px,4vw,34px);font-weight:800;line-height:1.45}
+    .contact-footer-details p{overflow-wrap:anywhere}
+    @media(max-width:650px){
+      .contact-extra-section{padding:14px 12px}
+      .contact-extra-card{padding:22px 18px;border-radius:14px}
+      .location-extra{grid-template-columns:minmax(0,1fr);gap:14px}
+      .location-art{min-height:138px}
+      .hours-extra{align-items:center;gap:14px}
+      .hours-extra>div:last-child{min-width:0}
+      .extra-button{min-height:44px;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+      .feedback-extra{max-width:100%}
+      .contact-footer-grid{gap:10px}
+      .contact-footer-grid>div{padding:16px 8px}
+      .contact-footer-copy{font-size:12px;padding-bottom:4px}
+      .whatsapp-float{bottom:calc(16px + env(safe-area-inset-bottom))}
+    }
+    @media(max-width:380px){
+      .contact-extra-card{padding:19px 14px}
+      .hours-extra{align-items:flex-start}
+      .extra-icon{margin-top:4px}
+      .feedback-form input,.feedback-form select,.feedback-form textarea{font-size:14px}
+    }
+
   </style>
 </head>
 
@@ -198,8 +233,8 @@
 
     <!-- PAGE BANNER -->
     <section class="page-banner">
-      <h1>Contact साधा</h1>
-      <p>फुटवेअरविषयी अधिक माहितीसाठी आमच्याशी Contact साधा.</p>
+      <h1>Contact Us</h1>
+      <p>Contact us for footwear enquiries, product details and store information.</p>
     </section>
 
 
@@ -207,7 +242,7 @@
     <section class="contact-extra-section">
       <div class="contact-extra-card location-extra">
         <div class="extra-copy">
-          <span class="extra-kicker">Visit Our Store</span>
+          <span class="extra-kicker">VISIT OUR STORE</span>
           <h2>Store Address</h2>
           <p>Netaji Market, Near Ganesh Book Depot,<br>Yavatmal – 445001, Maharashtra, India</p>
           <a class="extra-button" href="https://maps.app.goo.gl/G5K1qPWWmZpNCcXu8?g_st=aw" target="_blank" rel="noopener">Get Directions on Google Maps</a>
@@ -225,7 +260,7 @@
       <div class="contact-extra-card hours-extra">
         <div class="extra-icon">◷</div>
         <div>
-          <span class="extra-kicker">We Are Here to Help</span>
+          <span class="extra-kicker">WE ARE HERE TO HELP</span>
           <h2>Business Hours</h2>
           <p><strong>Monday – Sunday:</strong> 10:00 AM – 9:00 PM<br><strong>Open All Days.</strong></p>
           <a class="extra-button" href="tel:+919764707673">Call: 9764707673</a>
@@ -236,12 +271,12 @@
     <!-- CUSTOMER FEEDBACK -->
     <section class="contact-extra-section">
       <div class="contact-extra-card feedback-extra">
-        <span class="extra-kicker">Your Feedback Matters</span>
+        <span class="extra-kicker">YOUR FEEDBACK MATTERS</span>
         <h2>Share Your Feedback</h2>
-        <p>Tell us about your shopping experience at श्री समर्थ फुटवेअर.</p>
+        <p>Tell us about your shopping experience at Shree Samarth Footwear.</p>
         <form id="feedbackForm" class="feedback-form">
           <label for="feedbackName">Your Name</label>
-          <input id="feedbackName" name="name" type="text" maxlength="60" placeholder="Your Name लिहा" required>
+          <input id="feedbackName" name="name" type="text" maxlength="60" placeholder="Enter your name" required>
           <label for="feedbackRating">Your Rating</label>
           <select id="feedbackRating" name="rating" required>
             <option value="">Select a rating</option>
@@ -252,9 +287,9 @@
             <option value="1/5 - Needs Improvement">★ - सुधारणा आवश्यक</option>
           </select>
           <label for="feedbackMessage">Your Feedback</label>
-          <textarea id="feedbackMessage" name="message" rows="4" maxlength="1000" placeholder="Your Feedback येथे लिहा..." required></textarea>
+          <textarea id="feedbackMessage" name="message" rows="4" maxlength="1000" placeholder="Write your feedback here..." required></textarea>
           <button class="feedback-submit" type="submit">Send Feedback on WhatsApp</button>
-          <small>Your Feedback व्हॉट्सअॅपद्वारे दुकानापर्यंत पोहोचवला जाईल.</small>
+          <small>Your feedback will be sent to the store via WhatsApp.</small>
         </form>
       </div>
     </section>
@@ -262,11 +297,11 @@
     <!-- FREQUENTLY ASKED QUESTIONS -->
     <section class="contact-extra-section">
       <div class="contact-extra-card faq-extra">
-        <span class="extra-kicker">Need Help?</span>
+        <span class="extra-kicker">NEED HELP?</span>
         <h2>Frequently Asked Questions</h2>
         <details>
-          <summary>Men, Women आणि मुलांसाठी फुटवेअर उपलब्ध आहे का?</summary>
-          <p>होय. आमच्याकडे Men, Women आणि मुलांसाठी विविध प्रकारचे फुटवेअर उपलब्ध आहेत. सध्या उपलब्ध असलेली डिझाइन्स आणि आकार जाणून घेण्यासाठी आमच्याशी Contact साधा.</p>
+          <summary>Do you have footwear for men, women and children?</summary>
+          <p>Yes. We offer a variety of footwear for men, women and children. Contact us to check available designs and sizes.</p>
         </details>
         <details>
           <summary>Can I enquire or place an order on WhatsApp?</summary>
@@ -274,7 +309,7 @@
         </details>
         <details>
           <summary>Where is the store located?</summary>
-          <p>आमचे दुकान Netaji Market, Near Ganesh Book Depot, यवतमाळ – ४४५००१, महाराष्ट्र येथे आहे.</p>
+          <p>Our store is located at Netaji Market, Near Ganesh Book Depot, Yavatmal – 445001, Maharashtra, India.</p>
         </details>
         <details>
           <summary>How can I check product availability?</summary>
@@ -292,7 +327,7 @@
         <img src="./assets/swami-samarth-hd.png.png" alt="श्री स्वामी समर्थ">
         <h2>श्री समर्थ फुटवेअर</h2>
 
-        <p>Men, Women आणि मुलांसाठी विविध प्रकारच्या पादत्राणांचे विश्वासार्ह ठिकाण.</p>
+        <p>Your trusted destination for a wide range of footwear for men, women and children.</p>
         <div class="contact-footer-social">
           <a href="https://wa.me/919764707673" target="_blank" rel="noopener" aria-label="WhatsApp">WhatsApp</a>
           <a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram">Instagram</a>
