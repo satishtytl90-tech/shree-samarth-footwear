@@ -63,9 +63,9 @@ nav a:hover,nav a.active{color:#ffd16e;border-color:#ffd16e}
 .info-card{padding:25px;text-align:center}
 .info-card h3{margin-bottom:7px;color:var(--dark)}
 .info-card p{font-size:13px;color:#6b6258}
-footer{background:#fff2df;color:#49301d;padding:34px 15px;text-align:center;font-size:12px;border-top:3px solid var(--gold)}
-footer strong,footer h3{color:#e8c477;font-family:'Yatra One',serif;font-size:25px;display:block;margin-bottom:7px}
-footer a{color:#e8c477}
+footer{background-color:#85000d;background-image:radial-gradient(ellipse at 50% 40%,rgba(230,20,30,.52),transparent 70%),radial-gradient(circle at 15% 20%,rgba(40,0,0,.5),transparent 38%),radial-gradient(circle at 85% 75%,rgba(35,0,0,.42),transparent 42%),linear-gradient(115deg,#480006,#a70716 52%,#520009);color:#fff1d2;padding:34px 15px;text-align:center;font-size:12px;border-top:3px solid #d7a04b}
+footer strong,footer h3{color:#ffd27c;font-family:'Yatra One',serif;font-size:25px;display:block;margin-bottom:7px}
+footer a{color:#ffd27c}
 .whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:200;background:#20c967;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:27px;box-shadow:0 6px 18px #0004;border:3px solid #fff}
 .empty-note{background:var(--paper);border-left:4px solid var(--saffron);padding:17px 20px;border-radius:5px;color:#665f51;margin:20px 0}
 .contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0}
