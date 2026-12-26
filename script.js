@@ -20,7 +20,7 @@ document.addEventListener("DOMContentLoaded",function(){
       var rating=document.getElementById("feedbackRating").value;
       var message=document.getElementById("feedbackMessage").value.trim();
       if(!name||!rating||!message){feedbackForm.reportValidity();return;}
-      var text="Customer Feedback - Shree Samarth Footwear%0AName: "+encodeURIComponent(name)+"%0ARating: "+encodeURIComponent(rating)+"%0AFeedback: "+encodeURIComponent(message);
+      var text="ग्राहक अभिप्राय - श्री समर्थ फुटवेअर%0AName: "+encodeURIComponent(name)+"%0ARating: "+encodeURIComponent(rating)+"%0AFeedback: "+encodeURIComponent(message);
       window.open("https://wa.me/919764707673?text="+text,"_blank","noopener");
     });
   }
