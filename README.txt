@@ -1,4 +1,4 @@
-SHRI SAMARTH FOOTWEAR WEBSITE
+श्री समर्थ फुटवेअर संकेतस्थळ
 
 Files:
 - index.html: Home page
