@@ -10,3 +10,18 @@ function orderProduct(productName){
     if(link.getAttribute("data-page")===path) link.classList.add("active");
   });
 })();
+
+document.addEventListener("DOMContentLoaded",function(){
+  var feedbackForm=document.getElementById("feedbackForm");
+  if(feedbackForm){
+    feedbackForm.addEventListener("submit",function(event){
+      event.preventDefault();
+      var name=document.getElementById("feedbackName").value.trim();
+      var rating=document.getElementById("feedbackRating").value;
+      var message=document.getElementById("feedbackMessage").value.trim();
+      if(!name||!rating||!message){feedbackForm.reportValidity();return;}
+      var text="Customer Feedback - Shree Samarth Footwear%0AName: "+encodeURIComponent(name)+"%0ARating: "+encodeURIComponent(rating)+"%0AFeedback: "+encodeURIComponent(message);
+      window.open("https://wa.me/919764707673?text="+text,"_blank","noopener");
+    });
+  }
+});
