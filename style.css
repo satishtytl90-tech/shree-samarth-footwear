@@ -6,11 +6,11 @@ a{text-decoration:none;color:inherit}
 button{font-family:inherit;cursor:pointer}
 .topbar{background:linear-gradient(110deg,#4b0008,#9d0715 48%,#4b0008);color:#ffe8bd;text-align:center;padding:8px 12px;font-size:12px;letter-spacing:1px;font-weight:700;border-bottom:1px solid #d99a4a}
 header{background-color:#85000d;background-image:radial-gradient(ellipse at 50% 40%,rgba(230,20,30,.52),transparent 70%),radial-gradient(circle at 15% 20%,rgba(40,0,0,.5),transparent 38%),radial-gradient(circle at 85% 75%,rgba(35,0,0,.42),transparent 42%),linear-gradient(115deg,#480006,#a70716 52%,#520009);border-bottom:3px solid #d7a04b;position:sticky;top:0;z-index:100;box-shadow:0 6px 22px #26000655}
-.header-inner{max-width:1240px;margin:auto;padding:15px 24px 12px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.header-inner{max-width:1240px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .logo{display:grid;grid-template-columns:54px auto;grid-template-rows:auto auto;column-gap:10px;align-items:center;font-family:'Yatra One',serif;color:#fff1d2;line-height:1.25;white-space:nowrap;text-shadow:0 2px 3px #300006}
 .brand-swami{grid-column:1;grid-row:1 / span 2;width:54px;height:54px;object-fit:contain;border-radius:50%;border:2px solid #f2c46c;background:#fff8ed;margin:0}.logo span{grid-column:2;grid-row:1;font-size:clamp(24px,3vw,36px);font-weight:700;color:#fff1d2}
 .logo small{grid-column:2;grid-row:2;font-family:'Poppins',sans-serif;font-size:9px;letter-spacing:2.4px;color:#ffd27c;font-weight:800;margin-top:3px}
-nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2.4vw,27px);flex-wrap:wrap;width:100%}
+nav{display:flex;align-items:center;gap:19px;flex-wrap:wrap}
 nav a{font-size:12px;font-weight:800;color:#fff4dc;transition:.2s;padding:7px 2px;border-bottom:2px solid transparent;letter-spacing:.5px;text-shadow:0 1px 2px #300006}
 nav a:hover,nav a.active{color:#ffd16e;border-color:#ffd16e}
 .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 85% 12%,#52646a 0,transparent 27%),linear-gradient(120deg,#fff4e2 0%,#f8ead5 58%,#f2dfc3 100%);padding:76px 24px;color:#49301d}
