@@ -36,9 +36,9 @@ nav a:hover,nav a.active{color:#ffd16e;border-color:#ffd16e}
 .category-card p{font-size:12px;color:var(--muted);padding:0 10px 20px}
 .product-card img{width:100%;height:255px;object-fit:cover;background:#f0e7da}
 .product-info{padding:19px}
-.product-info h3{font-size:15px;color:#f8ead5;margin-bottom:5px}
+.product-info h3{font-size:15px;color:#713a12;margin-bottom:5px}
 .product-info p{color:var(--muted);font-size:12px;margin-bottom:14px}
-.order-btn{display:block;width:100%;background:linear-gradient(135deg,#f8ead5,#fff4e2);color:#fff;text-align:center;padding:12px;border:1px solid #f8ead5;border-radius:4px;font-size:12px;font-weight:700}
+.order-btn{display:block;width:100%;background:linear-gradient(135deg,#c87918,#e6a83d);color:#fff;text-align:center;padding:12px;border:1px solid #b96a12;border-radius:4px;font-size:12px;font-weight:700;box-shadow:0 2px 6px #8a4b1833}
 .order-btn:hover{background:#c85a12;border-color:#c85a12}
 .page-banner{text-align:center;background:linear-gradient(120deg,#fff4e2,#f5e5ce);color:#49301d;padding:60px 20px;border-bottom:3px solid var(--gold)}
 .page-banner h1{font-family:'Yatra One',serif;font-size:clamp(32px,5vw,50px);color:#713a12}
