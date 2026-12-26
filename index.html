@@ -293,6 +293,20 @@ nav a:hover{color:var(--gold)}
   font-size:14px;
   margin-bottom:25px;
 }
+
+/* Contact Store Photo */
+.contact-store-photo{
+  display:block;
+  width:100%;
+  max-height:560px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:14px;
+  margin:0 auto 30px;
+  border:5px solid #fff;
+  box-shadow:0 8px 24px #00000018;
+}
+
 .contact-cards{
   display:grid;
   grid-template-columns:repeat(3,1fr);
@@ -371,6 +385,10 @@ footer strong{
   .about{grid-template-columns:1fr;gap:22px}
   .about img{height:250px}
   .contact-cards{grid-template-columns:1fr}
+  .contact-store-photo{
+    max-height:450px;
+    object-fit:contain;
+  }
 }
 @media(max-width:420px){
   .logo{font-size:23px}
@@ -382,6 +400,7 @@ footer strong{
   .product-card img{height:145px}
   .product-info h3{font-size:13px}
   .order-btn{font-size:11px}
+  .contact-section{padding:40px 13px}
 }
 </style>
 </head>
@@ -548,6 +567,14 @@ footer strong{
   <div class="contact-inner">
     <h2>Contact Us</h2>
     <p>Get in touch with us for product enquiries and store information.</p>
+
+    <!-- Store Photo -->
+    <img
+      class="contact-store-photo"
+      src="assets/shop-front.png.png"
+      alt="Shri Samarth Footwear Store"
+      loading="lazy"
+    >
 
     <div class="contact-cards">
       <div class="contact-card">
