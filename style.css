@@ -1,72 +1,73 @@
-:root{--cream:#fbf5e9;--paper:#fffdf8;--terracotta:#9b4f32;--terracotta-dark:#653321;--brown:#39251d;--gold:#c49a45;--muted:#78695e;--line:#e8d8c4}
+:root{--cream:#f7f0e5;--paper:#fffaf2;--terracotta:#a83f2b;--terracotta-dark:#4b171b;--brown:#241316;--gold:#d5a94e;--muted:#78645d;--line:#e5d2b8}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:'Poppins',sans-serif;background:var(--cream);color:var(--brown);line-height:1.65}
 a{text-decoration:none;color:inherit}
 button{font-family:inherit;cursor:pointer}
-.topbar{background:var(--brown);color:#f7e8c9;text-align:center;padding:8px 12px;font-size:12px;letter-spacing:.5px;font-weight:600}
-header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:100;box-shadow:0 4px 18px #39251d0d}
-.header-inner{max-width:1200px;margin:auto;padding:13px 20px;display:flex;align-items:center;justify-content:space-between;gap:18px}
-.logo{font-family:'Yatra One',serif;font-size:clamp(22px,3.5vw,36px);font-weight:700;color:var(--terracotta-dark);line-height:1.35;white-space:nowrap}
-nav{display:flex;align-items:center;gap:17px;flex-wrap:wrap}
-nav a{font-size:12px;font-weight:600;color:#5d493d;transition:.2s}
-nav a:hover,nav a.active{color:var(--terracotta)}
-.hero{background:radial-gradient(circle at 80% 20%,#f3dfbd 0,transparent 34%),linear-gradient(115deg,#f4e6d1,#fffaf1 62%,#e8d1ae);padding:64px 20px}
-.hero-inner{max-width:1200px;margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:44px}
-.hero-tag{display:inline-block;background:#ead7b5;color:var(--terracotta-dark);padding:7px 15px;border-radius:3px;font-size:11px;font-weight:700;letter-spacing:1.1px;margin-bottom:18px}
-.hero h1{font-family:'Yatra One',serif;font-size:clamp(34px,5vw,58px);line-height:1.2;color:var(--terracotta-dark);margin-bottom:18px}
-.hero p{color:#665449;font-size:15px;margin-bottom:26px;max-width:550px}
-.primary-btn{display:inline-block;background:var(--terracotta);color:#fffaf1;padding:13px 25px;border-radius:4px;font-size:13px;font-weight:700;border:1px solid var(--terracotta);transition:.2s}
-.primary-btn:hover{background:var(--terracotta-dark);transform:translateY(-2px)}
-.hero-image{width:100%;height:390px;object-fit:cover;border-radius:7px;border:8px solid #fffaf2;box-shadow:0 16px 40px #39251d24}
-.section{max-width:1200px;padding:62px 20px;margin:auto}
-.section-heading{text-align:center;margin-bottom:34px}
-.section-heading h2{font-family:'Yatra One',serif;font-size:clamp(25px,4vw,34px);color:var(--terracotta-dark)}
-.section-heading p{color:var(--muted);font-size:13px;margin-top:5px}
-.heading-line{width:58px;height:3px;background:var(--gold);margin:12px auto}
-.categories,.products,.info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
-.category-card,.product-card,.info-card{background:var(--paper);border:1px solid var(--line);border-radius:7px;overflow:hidden;box-shadow:0 6px 20px #39251d0a;transition:.25s}
+.topbar{background:linear-gradient(90deg,#3a1018,#7b2426,#3a1018);color:#ffe9b8;text-align:center;padding:10px 12px;font-size:12px;letter-spacing:1.1px;font-weight:700;border-bottom:2px solid var(--gold)}
+header{background:#fffaf2;border-bottom:1px solid #d8bd91;position:sticky;top:0;z-index:100;box-shadow:0 8px 24px #32141918}
+.header-inner{max-width:1240px;margin:auto;padding:15px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{font-family:'Yatra One',serif;font-size:clamp(23px,3.5vw,38px);font-weight:700;color:#671c24;line-height:1.3;white-space:nowrap;text-shadow:1px 1px 0 #f2d99e}
+nav{display:flex;align-items:center;gap:19px;flex-wrap:wrap}
+nav a{font-size:12px;font-weight:700;color:#4b3030;transition:.2s;padding:7px 0;border-bottom:2px solid transparent}
+nav a:hover,nav a.active{color:var(--terracotta);border-color:var(--gold)}
+.hero{position:relative;overflow:hidden;background:radial-gradient(ellipse at 85% 15%,#b8783b 0,transparent 28%),linear-gradient(120deg,#351117 0%,#67252a 48%,#9b4c32 100%);padding:76px 24px;color:#fff8ec}
+.hero:before{content:'श्री';position:absolute;right:4%;top:-95px;font-family:'Yatra One',serif;font-size:390px;line-height:1;color:#fff;opacity:.035;pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:1240px;margin:auto;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:55px}
+.hero-tag{display:inline-block;background:#f2d59b;color:#4b171b;padding:8px 17px;border-radius:30px;font-size:11px;font-weight:800;letter-spacing:1px;margin-bottom:21px;box-shadow:0 5px 16px #16090b40}
+.hero h1{font-family:'Yatra One',serif;font-size:clamp(39px,5.4vw,68px);line-height:1.17;color:#fff2d6;margin-bottom:20px;text-shadow:0 4px 15px #16090b55}
+.hero p{color:#f3dfd0;font-size:15px;margin-bottom:30px;max-width:560px}
+.primary-btn{display:inline-block;background:linear-gradient(135deg,#f4d58e,#c28a35);color:#39151a;padding:15px 29px;border-radius:5px;font-size:13px;font-weight:800;border:1px solid #f8dfaa;box-shadow:0 8px 22px #16090b55;transition:.2s}
+.primary-btn:hover{background:#fff0c9;transform:translateY(-3px);box-shadow:0 12px 26px #16090b66}
+.hero-image{width:100%;height:430px;object-fit:cover;border-radius:18px;border:5px solid #f5d99e;box-shadow:0 22px 55px #16090b70;transform:rotate(1deg)}
+.section{max-width:1240px;padding:72px 24px;margin:auto}
+.section-heading{text-align:center;margin-bottom:40px}
+.section-heading h2{font-family:'Yatra One',serif;font-size:clamp(29px,4vw,42px);color:#641e25}
+.section-heading p{color:var(--muted);font-size:13px;margin-top:7px}
+.heading-line{width:90px;height:4px;background:linear-gradient(90deg,#9d342a,#e3bd68);margin:15px auto;border-radius:5px}
+.categories,.products,.info-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:25px}
+.category-card,.product-card,.info-card{background:var(--paper);border:1px solid #e0c9a7;border-radius:12px;overflow:hidden;box-shadow:0 9px 26px #4a1b1b12;transition:.25s}
+.category-card:hover,.product-card:hover{transform:translateY(-8px);box-shadow:0 18px 36px #4a1b1b22;border-color:#c18c45}
 .category-card{text-align:center}
-.category-card:hover,.product-card:hover{transform:translateY(-4px);box-shadow:0 12px 28px #39251d17;border-color:#d5b98e}
-.category-card img{width:100%;height:220px;object-fit:cover;background:#eee1d0}
-.category-card h3{font-family:'Yatra One',serif;font-size:19px;color:var(--terracotta-dark);margin:14px 8px 5px}
-.category-card p{font-size:12px;color:var(--muted);padding:0 10px 18px}
-.product-card img{width:100%;height:245px;object-fit:cover;background:#f0e7da}
-.product-info{padding:17px}
-.product-info h3{font-size:15px;color:var(--terracotta-dark);margin-bottom:5px}
+.category-card img{width:100%;height:235px;object-fit:cover;background:#eee1d0}
+.category-card h3{font-family:'Yatra One',serif;font-size:21px;color:#641e25;margin:16px 8px 5px}
+.category-card p{font-size:12px;color:var(--muted);padding:0 10px 20px}
+.product-card img{width:100%;height:255px;object-fit:cover;background:#f0e7da}
+.product-info{padding:19px}
+.product-info h3{font-size:15px;color:#641e25;margin-bottom:5px}
 .product-info p{color:var(--muted);font-size:12px;margin-bottom:14px}
-.order-btn{display:block;width:100%;background:var(--terracotta);color:#fff;text-align:center;padding:11px;border:1px solid var(--terracotta);border-radius:4px;font-size:12px;font-weight:700}
-.order-btn:hover{background:var(--terracotta-dark)}
-.page-banner{text-align:center;background:linear-gradient(110deg,#f1e0c8,#fffaf1 58%,#ead5b5);padding:48px 20px;border-bottom:1px solid var(--line)}
-.page-banner h1{font-family:'Yatra One',serif;font-size:clamp(29px,5vw,44px);color:var(--terracotta-dark)}
-.page-banner p{color:#665449;margin-top:8px;font-size:13px}
-.devotional{text-align:center;background:#efe0c5;padding:32px 15px;border-top:1px solid #dfc79f;border-bottom:1px solid #dfc79f}
-.devotional h2{font-family:'Yatra One',serif;color:var(--terracotta-dark);font-size:clamp(27px,5vw,42px)}
-.devotional p{color:#78604b;font-size:12px;margin-top:8px}
-.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:38px;align-items:center}
-.about-layout img{width:100%;height:330px;object-fit:cover;border-radius:7px;border:7px solid var(--paper);box-shadow:0 8px 24px #39251d16}
-.about-layout h2{font-family:'Yatra One',serif;font-size:30px;color:var(--terracotta-dark);margin-bottom:15px}
+.order-btn{display:block;width:100%;background:linear-gradient(135deg,#8f2e2b,#541920);color:#fff;text-align:center;padding:12px;border:1px solid #7c2928;border-radius:5px;font-size:12px;font-weight:700;box-shadow:0 5px 12px #4b171b20}
+.order-btn:hover{background:#321116}
+.page-banner{text-align:center;background:linear-gradient(120deg,#351117,#792a2b,#a65335);color:#fff4df;padding:60px 20px;border-bottom:4px solid var(--gold)}
+.page-banner h1{font-family:'Yatra One',serif;font-size:clamp(32px,5vw,50px);color:#fff0cd}
+.page-banner p{color:#f3dccc;margin-top:10px;font-size:14px}
+.devotional{text-align:center;background:linear-gradient(100deg,#3b1219,#77272b,#3b1219);padding:42px 15px;border-top:3px solid var(--gold);border-bottom:3px solid var(--gold)}
+.devotional h2{font-family:'Yatra One',serif;color:#f3d28e;font-size:clamp(30px,5vw,46px)}
+.devotional p{color:#f3dfd0;font-size:12px;margin-top:8px}
+.about-layout{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}
+.about-layout img{width:100%;height:350px;object-fit:cover;border-radius:14px;border:6px solid var(--paper);box-shadow:0 12px 30px #39251d24}
+.about-layout h2{font-family:'Yatra One',serif;font-size:34px;color:#641e25;margin-bottom:15px}
 .about-layout p{color:#696057;font-size:14px;margin-bottom:15px}
-.contact-section{background:#f3e5d0;padding:55px 20px}
+.contact-section{background:linear-gradient(120deg,#f0dfc8,#fff8ed);padding:65px 20px}
 .contact-inner{max-width:1000px;margin:auto;text-align:center}
-.contact-inner h2{font-family:'Yatra One',serif;font-size:30px;color:var(--terracotta-dark);margin-bottom:10px}
+.contact-inner h2{font-family:'Yatra One',serif;font-size:34px;color:#641e25;margin-bottom:10px}
 .contact-inner>p{color:#6f6255;font-size:14px;margin-bottom:25px}
-.contact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
-.contact-card{background:var(--paper);border:1px solid var(--line);padding:20px 10px;border-radius:7px}
-.contact-card h3{font-size:14px;margin-bottom:7px;color:var(--terracotta-dark)}
+.contact-cards{display:grid;grid-template-columns:repeat(3,1fr);gap:17px}
+.contact-card{background:var(--paper);border:1px solid #dfc69f;padding:24px 12px;border-radius:10px;box-shadow:0 8px 20px #4a1b1b0d}
+.contact-card h3{font-size:14px;margin-bottom:7px;color:#641e25}
 .contact-card p{font-size:13px;color:#6b6258;overflow-wrap:anywhere}
-.contact-card a{color:var(--terracotta);font-weight:600}
-.store-photo{display:block;width:100%;max-height:450px;object-fit:contain;border-radius:7px;margin:0 auto 25px;border:5px solid var(--paper)}
-.info-card{padding:22px;text-align:center}
-.info-card h3{margin-bottom:7px;color:var(--terracotta-dark)}
+.contact-card a{color:var(--terracotta);font-weight:700}
+.store-photo{display:block;width:100%;max-height:450px;object-fit:contain;border-radius:10px;margin:0 auto 25px;border:5px solid var(--paper);box-shadow:0 12px 28px #39251d20}
+.info-card{padding:25px;text-align:center}
+.info-card h3{margin-bottom:7px;color:#641e25}
 .info-card p{font-size:13px;color:#6b6258}
-footer{background:var(--brown);color:#f7eee1;padding:27px 15px;text-align:center;font-size:12px}
-footer strong,footer h3{color:#e0bd78;font-family:'Yatra One',serif;font-size:22px;display:block;margin-bottom:7px}
-footer a{color:#e0bd78}
-.whatsapp-float{position:fixed;right:18px;bottom:18px;z-index:200;background:#20c967;color:#fff;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;box-shadow:0 4px 15px #0003}
-.empty-note{background:var(--paper);border-left:4px solid var(--gold);padding:15px 18px;border-radius:4px;color:#665f51;margin:20px 0}
+footer{background:#241316;color:#f7eee1;padding:34px 15px;text-align:center;font-size:12px;border-top:3px solid var(--gold)}
+footer strong,footer h3{color:#e8c477;font-family:'Yatra One',serif;font-size:25px;display:block;margin-bottom:7px}
+footer a{color:#e8c477}
+.whatsapp-float{position:fixed;right:20px;bottom:20px;z-index:200;background:#20c967;color:#fff;width:58px;height:58px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:27px;box-shadow:0 6px 18px #0004;border:3px solid #fff}
+.empty-note{background:var(--paper);border-left:4px solid var(--gold);padding:17px 20px;border-radius:5px;color:#665f51;margin:20px 0}
 .contact-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin:25px 0}
 .contact-actions .order-btn{width:auto;min-width:190px}
-.map-section{background:var(--paper);border:1px solid var(--line);border-radius:8px}
-@media(max-width:800px){.header-inner{flex-direction:column;gap:8px}.logo{font-size:clamp(24px,6vw,34px)}nav{width:100%;justify-content:center;gap:10px 16px}nav a{font-size:12px}.hero{padding:42px 18px}.hero-inner{grid-template-columns:1fr;gap:25px}.hero-image{height:280px}.categories,.products,.info-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.category-card img{height:155px}.product-card img{height:185px}.product-info{padding:12px}.about-layout{grid-template-columns:1fr;gap:22px}.about-layout img{height:250px}.contact-cards{grid-template-columns:1fr}}
-@media(max-width:420px){.logo{font-size:23px}nav{gap:9px 12px}nav a{font-size:11px}.section{padding:42px 13px}.category-card img{height:125px}.category-card h3{font-size:14px}.product-card img{height:145px}.product-info h3{font-size:13px}.order-btn{font-size:11px}.page-banner{padding:35px 14px}}
+.map-section{background:var(--paper);border:1px solid var(--line);border-radius:10px}
+@media(max-width:800px){.header-inner{flex-direction:column;gap:9px;padding:12px}.logo{font-size:clamp(24px,6vw,34px)}nav{width:100%;justify-content:center;gap:8px 15px}nav a{font-size:11px}.hero{padding:48px 18px}.hero-inner{grid-template-columns:1fr;gap:28px}.hero-image{height:290px;transform:none}.hero h1{font-size:clamp(37px,9vw,54px)}.categories,.products,.info-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.category-card img{height:160px}.product-card img{height:185px}.product-info{padding:12px}.about-layout{grid-template-columns:1fr;gap:22px}.about-layout img{height:250px}.contact-cards{grid-template-columns:1fr}.section{padding:52px 16px}}
+@media(max-width:420px){.logo{font-size:23px}nav{gap:7px 11px}nav a{font-size:10px}.section{padding:42px 12px}.category-card img{height:125px}.category-card h3{font-size:15px}.product-card img{height:145px}.product-info h3{font-size:13px}.order-btn{font-size:10px;padding:10px}.page-banner{padding:40px 14px}}
