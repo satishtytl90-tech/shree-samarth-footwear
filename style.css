@@ -103,3 +103,6 @@ header .header-inner > .logo .brand-name strong{font-size:1em!important;font-wei
  header .header-inner > .logo .brand-name{font-size:clamp(17px,4.5vw,23px)!important}
 }
 
+
+/* Keep the Swami image in a circular frame in the header */
+header .header-inner > .logo .brand-mark{border-radius:50%!important;object-fit:cover!important;border:2px solid #f2c46c!important;background:#fff8ed!important;overflow:hidden!important;}
