@@ -145,6 +145,27 @@
     .contact-footer-copy{max-width:1200px;margin:28px auto 0;padding-top:18px;border-top:1px solid #d7a04b;font-size:13px;color:#fff1d2}
     .copy-divider{padding:0 14px;color:#ffd27c}
     @media(max-width:800px){.contact-footer-grid{grid-template-columns:1fr;gap:18px}.contact-footer-grid>div{padding:18px 10px}.contact-footer-grid>div+div{border-left:0;border-top:1px solid #d7a04b}.contact-premium-footer{padding:28px 16px 16px}.contact-footer-copy{line-height:1.8}.copy-divider{padding:0 5px}}
+
+    /* CONTACT PAGE EXTRA SECTIONS */
+    .contact-extra-section{padding:24px 20px;background:linear-gradient(120deg,#f0e4d0,#fffaf1)}
+    .contact-extra-card{max-width:1100px;margin:0 auto;background:#fffaf0;border:1px solid #ead58c;border-radius:16px;padding:28px 32px;box-shadow:0 8px 24px rgba(90,45,10,.07)}
+    .contact-extra-card h2{font-family:'Yatra One',serif;color:#713a12;font-size:clamp(25px,4vw,34px);margin:5px 0 12px}
+    .contact-extra-card p{color:#6b6258;line-height:1.75;font-size:14px;margin:8px 0 16px}
+    .extra-kicker{font-size:10px;letter-spacing:2px;font-weight:800;color:#b56b18}
+    .extra-button{display:inline-block;background:linear-gradient(135deg,#c87918,#e6a83d);color:#fff;text-decoration:none;padding:12px 20px;border-radius:6px;font-size:13px;font-weight:700;box-shadow:0 3px 9px #8a4b1828}
+    .location-extra{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}
+    .location-art{min-height:190px;border-radius:12px;background:radial-gradient(circle at 50% 38%,#fff4ce,#f3dfad 70%,#e9cc8a);border:1px solid #e2c47a;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:18px;color:#713a12}
+    .location-pin{font-size:48px;margin-bottom:10px}
+    .location-art strong{font-size:14px;letter-spacing:.7px}
+    .location-art small{margin-top:7px;color:#765d3d}
+    .hours-extra{display:flex;align-items:center;gap:22px}
+    .extra-icon{width:72px;height:72px;flex:0 0 72px;border-radius:50%;display:grid;place-items:center;background:#fff0bd;color:#9a5a12;font-size:44px}
+    .hours-extra p{margin-bottom:14px}
+    .faq-extra{max-width:1100px}
+    .faq-extra details{background:#fffdf7;border:1px solid #ead58c;border-radius:9px;margin-top:12px;padding:14px 17px}
+    .faq-extra summary{cursor:pointer;color:#713a12;font-size:14px;font-weight:700}
+    .faq-extra details p{margin:10px 0 0}
+    @media(max-width:650px){.contact-extra-section{padding:16px 12px}.contact-extra-card{padding:22px 18px}.location-extra{grid-template-columns:1fr;gap:16px}.location-art{min-height:150px}.hours-extra{align-items:flex-start;gap:14px}.extra-icon{width:52px;height:52px;flex-basis:52px;font-size:32px}}
   </style>
 </head>
 
@@ -186,6 +207,60 @@
       <p>We are happy to help with product enquiries.</p>
     </section>
 
+
+    <!-- OUR STORE LOCATION -->
+    <section class="contact-extra-section">
+      <div class="contact-extra-card location-extra">
+        <div class="extra-copy">
+          <span class="extra-kicker">VISIT OUR STORE</span>
+          <h2>Our Store Location</h2>
+          <p>Netaji Market, near Ganesh Book Depot,<br>Yavatmal – 445001, Maharashtra, India</p>
+          <a class="extra-button" href="https://maps.app.goo.gl/G5K1qPWWmZpNCcXu8?g_st=aw" target="_blank" rel="noopener">View on Google Maps</a>
+        </div>
+        <div class="location-art" aria-label="Store location">
+          <span class="location-pin">📍</span>
+          <strong>SHREE SAMARTH FOOTWEAR</strong>
+          <small>Netaji Market, Yavatmal</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- BUSINESS HOURS -->
+    <section class="contact-extra-section">
+      <div class="contact-extra-card hours-extra">
+        <div class="extra-icon">◷</div>
+        <div>
+          <span class="extra-kicker">WE ARE HERE TO HELP</span>
+          <h2>Business Hours</h2>
+          <p>For today's store timings and availability, please call us before visiting.</p>
+          <a class="extra-button" href="tel:+919764707673">Call 9764707673</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- FREQUENTLY ASKED QUESTIONS -->
+    <section class="contact-extra-section">
+      <div class="contact-extra-card faq-extra">
+        <span class="extra-kicker">NEED HELP?</span>
+        <h2>Frequently Asked Questions</h2>
+        <details>
+          <summary>Do you have footwear for men, women and kids?</summary>
+          <p>Yes. Shree Samarth Footwear offers footwear options for men, women and kids. Contact us to check current designs and sizes.</p>
+        </details>
+        <details>
+          <summary>Can I enquire or place an order on WhatsApp?</summary>
+          <p>Yes. Message us on WhatsApp for product details, sizes, availability and orders.</p>
+        </details>
+        <details>
+          <summary>Where is the store located?</summary>
+          <p>We are located at Netaji Market, near Ganesh Book Depot, Yavatmal – 445001, Maharashtra.</p>
+        </details>
+        <details>
+          <summary>How can I check product availability?</summary>
+          <p>Call or WhatsApp us at 9764707673 to confirm available designs and sizes.</p>
+        </details>
+      </div>
+    </section>
   </main>
 
   <!-- CONTACT PAGE FOOTER: BRAND, STORE DETAILS & GOOGLE MAP -->
