@@ -117,3 +117,14 @@ header .header-inner a.logo > span.brand-name{display:inline-block!important;fon
 header .header-inner a.logo > span.brand-name strong{font-weight:900!important;}
 @media(max-width:800px){header .header-inner a.logo > span.brand-name{font-size:29px!important;}}
 @media(max-width:380px){header .header-inner a.logo > span.brand-name{font-size:25px!important;}}
+
+
+/* Technical accessibility and responsive safeguards */
+:focus-visible{outline:3px solid #1b67c9;outline-offset:3px}
+img{max-width:100%}
+button:disabled{opacity:.6;cursor:not-allowed}
+@media(max-width:800px){
+  html,body{width:100%;overflow-x:hidden}
+  .header-inner{width:100%}
+  header .header-inner > .logo{max-width:100%!important}
+}
