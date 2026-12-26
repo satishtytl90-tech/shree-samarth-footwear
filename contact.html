@@ -166,6 +166,15 @@
     .faq-extra summary{cursor:pointer;color:#713a12;font-size:14px;font-weight:700}
     .faq-extra details p{margin:10px 0 0}
     @media(max-width:650px){.contact-extra-section{padding:16px 12px}.contact-extra-card{padding:22px 18px}.location-extra{grid-template-columns:1fr;gap:16px}.location-art{min-height:150px}.hours-extra{align-items:flex-start;gap:14px}.extra-icon{width:52px;height:52px;flex-basis:52px;font-size:32px}}
+
+    /* CUSTOMER FEEDBACK FORM */
+    .feedback-extra{max-width:850px}
+    .feedback-form{display:grid;gap:9px;text-align:left;margin-top:18px}
+    .feedback-form label{font-size:13px;font-weight:700;color:#713a12}
+    .feedback-form input,.feedback-form select,.feedback-form textarea{width:100%;box-sizing:border-box;border:1px solid #e3cfaa;border-radius:8px;background:#fffdf8;padding:12px 13px;color:#49301d;font:inherit;font-size:14px;outline:none}
+    .feedback-form input:focus,.feedback-form select:focus,.feedback-form textarea:focus{border-color:#c87918;box-shadow:0 0 0 3px #c8791820}
+    .feedback-submit{border:0;border-radius:8px;background:linear-gradient(135deg,#a70716,#72000b);color:#fff;padding:14px 18px;font:inherit;font-weight:700;cursor:pointer;margin-top:5px}
+    .feedback-form small{font-size:11px;color:#766958;text-align:center}
   </style>
 </head>
 
@@ -235,6 +244,32 @@
           <p><strong>Monday – Sunday:</strong> 10:00 AM – 9:00 PM<br><strong>Open all days.</strong></p>
           <a class="extra-button" href="tel:+919764707673">Call 9764707673</a>
         </div>
+      </div>
+    </section>
+
+    <!-- CUSTOMER FEEDBACK -->
+    <section class="contact-extra-section">
+      <div class="contact-extra-card feedback-extra">
+        <span class="extra-kicker">WE VALUE YOUR OPINION</span>
+        <h2>Share Your Feedback</h2>
+        <p>Tell us about your shopping experience at Shree Samarth Footwear.</p>
+        <form id="feedbackForm" class="feedback-form">
+          <label for="feedbackName">Your Name</label>
+          <input id="feedbackName" name="name" type="text" maxlength="60" placeholder="Enter your name" required>
+          <label for="feedbackRating">Your Rating</label>
+          <select id="feedbackRating" name="rating" required>
+            <option value="">Select your rating</option>
+            <option value="5/5 - Excellent">★★★★★ - Excellent</option>
+            <option value="4/5 - Very Good">★★★★ - Very Good</option>
+            <option value="3/5 - Good">★★★ - Good</option>
+            <option value="2/5 - Average">★★ - Average</option>
+            <option value="1/5 - Needs Improvement">★ - Needs Improvement</option>
+          </select>
+          <label for="feedbackMessage">Your Feedback</label>
+          <textarea id="feedbackMessage" name="message" rows="4" maxlength="1000" placeholder="Write your feedback here..." required></textarea>
+          <button class="feedback-submit" type="submit">Send Feedback on WhatsApp</button>
+          <small>Your feedback will be shared with the store through WhatsApp.</small>
+        </form>
       </div>
     </section>
 
