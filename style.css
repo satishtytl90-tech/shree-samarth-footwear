@@ -4,7 +4,7 @@ html{scroll-behavior:smooth}
 body{font-family:'Poppins',sans-serif;background:var(--cream);color:var(--brown);line-height:1.65}
 a{text-decoration:none;color:inherit}
 button{font-family:inherit;cursor:pointer}
-.topbar{background:linear-gradient(110deg,#4b0008,#9d0715 48%,#4b0008);color:#ffe8bd;text-align:center;padding:8px 12px;font-size:12px;letter-spacing:1px;font-weight:700;border-bottom:1px solid #d99a4a}
+.topbar{background-color:#85000d;background-image:radial-gradient(ellipse at 50% 40%,rgba(230,20,30,.52),transparent 70%),radial-gradient(circle at 15% 20%,rgba(40,0,0,.5),transparent 38%),radial-gradient(circle at 85% 75%,rgba(35,0,0,.42),transparent 42%),linear-gradient(115deg,#480006,#a70716 52%,#520009);color:#ffe8bd;text-align:center;padding:8px 12px;font-size:12px;letter-spacing:1px;font-weight:700;border-bottom:1px solid #d99a4a}
 header{background-color:#85000d;background-image:radial-gradient(ellipse at 50% 40%,rgba(230,20,30,.52),transparent 70%),radial-gradient(circle at 15% 20%,rgba(40,0,0,.5),transparent 38%),radial-gradient(circle at 85% 75%,rgba(35,0,0,.42),transparent 42%),linear-gradient(115deg,#480006,#a70716 52%,#520009);border-bottom:4px solid #d7a04b;position:sticky;top:0;z-index:100;box-shadow:0 6px 22px #26000655}
 .header-inner{max-width:1240px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
 .logo{display:grid;grid-template-columns:66px auto;grid-template-rows:auto auto;column-gap:12px;align-items:center;font-family:'Yatra One',serif;color:#fff1d2;line-height:1.25;white-space:nowrap;text-shadow:0 2px 3px #300006}
