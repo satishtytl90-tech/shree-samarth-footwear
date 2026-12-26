@@ -1,4 +1,4 @@
-:root{--cream:#fff9ed;--paper:#fffdf7;--dark:#fff8ed;--dark2:#f6ead8;--saffron:#e87516;--gold:#e5a33b;--brown:#39291f;--muted:#75685c;--line:#e8dcc8}
+:root{--cream:#fff9ed;--paper:#fffdf7;--dark:#49301d;--dark2:#6b4327;--saffron:#e87516;--gold:#e5a33b;--brown:#39291f;--muted:#75685c;--line:#e8dcc8}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{font-family:'Poppins',sans-serif;background:var(--cream);color:var(--brown);line-height:1.65}
