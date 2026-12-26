@@ -7,9 +7,9 @@ button{font-family:inherit;cursor:pointer}
 .topbar{background:linear-gradient(90deg,#fff2df,#263943,#fff2df);color:#713a12;text-align:center;padding:10px 12px;font-size:12px;letter-spacing:1px;font-weight:700;border-bottom:2px solid var(--gold)}
 header{background:var(--paper);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:100;box-shadow:0 5px 20px #fff8ed12}
 .header-inner{max-width:1240px;margin:auto;padding:13px 24px;display:flex;align-items:center;justify-content:space-between;gap:20px}
-.logo{display:flex;flex-direction:column;align-items:flex-start;font-family:'Yatra One',serif;color:var(--dark);line-height:1.25;white-space:nowrap}
-.brand-swami{width:54px;height:54px;object-fit:contain;border-radius:50%;border:2px solid #e5a33b;background:#fff8ed;margin-right:10px}.logo span{font-size:clamp(22px,3vw,34px);font-weight:700}
-.logo small{font-family:'Poppins',sans-serif;font-size:9px;letter-spacing:2.4px;color:#c85a12;font-weight:800;margin-top:3px}
+.logo{display:grid;grid-template-columns:54px auto;grid-template-rows:auto auto;column-gap:10px;align-items:center;font-family:'Yatra One',serif;color:#a83200;line-height:1.25;white-space:nowrap}
+.brand-swami{grid-column:1;grid-row:1 / span 2;width:54px;height:54px;object-fit:contain;border-radius:50%;border:2px solid #e5a33b;background:#fff8ed;margin:0}.logo span{grid-column:2;grid-row:1;font-size:clamp(22px,3vw,34px);font-weight:700;color:#a83200}
+.logo small{grid-column:2;grid-row:2;font-family:'Poppins',sans-serif;font-size:9px;letter-spacing:2.4px;color:#a83200;font-weight:800;margin-top:3px}
 nav{display:flex;align-items:center;gap:19px;flex-wrap:wrap}
 nav a{font-size:12px;font-weight:700;color:#34434a;transition:.2s;padding:7px 0;border-bottom:2px solid transparent}
 nav a:hover,nav a.active{color:#d66a12;border-color:var(--saffron)}
