@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Modak&display=swap');
 :root{--cream:#fff9ed;--paper:#fffdf7;--dark:#49301d;--dark2:#6b4327;--saffron:#e87516;--gold:#e5a33b;--brown:#39291f;--muted:#75685c;--line:#e8dcc8}
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth}
@@ -93,16 +94,16 @@ header .header-inner > .logo .brand-mark{
 }
 header .header-inner > .logo .brand-name{
   display:block!important;color:#f7c928!important;font-family:'Modak',serif!important;
-  font-size:clamp(20px,2.2vw,29px)!important;line-height:1.12!important;
+  font-size:clamp(17px,2vw,25px)!important;line-height:1.1!important;
   letter-spacing:.2px!important;white-space:nowrap!important;text-shadow:1px 2px 2px rgba(0,0,0,.35)!important;
 }
-header .header-inner > .logo .brand-name strong{font-size:1.08em!important;font-weight:400!important}
+header .header-inner > .logo .brand-name strong{font-size:1em!important;font-weight:400!important}
 @media(max-width:800px){
  header .header-inner > .logo{gap:8px!important}
  header .header-inner > .logo .brand-mark{width:54px!important;height:54px!important;flex-basis:54px!important}
- header .header-inner > .logo .brand-name{font-size:clamp(20px,5.5vw,27px)!important}
+ header .header-inner > .logo .brand-name{font-size:clamp(17px,4.5vw,23px)!important}
 }
 
 /* MODAK Devanagari display font for all Marathi store and section names */
-@import url('https://fonts.googleapis.com/css2?family=Modak&display=swap');
+
 header .header-inner > .logo .brand-name, .contact-footer-brand h2, footer strong, footer h3 {font-family:'Modak',serif!important;font-weight:400!important;}
