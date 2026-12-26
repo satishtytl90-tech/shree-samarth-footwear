@@ -111,3 +111,9 @@ header .header-inner > .logo .brand-mark{border-radius:50%!important;object-fit:
 header .header-inner > .logo .brand-name{font-family:'Noto Sans Devanagari',sans-serif!important;font-size:clamp(23px,2.7vw,34px)!important;font-weight:800!important;line-height:1.15!important;letter-spacing:0!important;white-space:nowrap!important;}
 header .header-inner > .logo .brand-name strong{font-size:1em!important;font-weight:800!important;}
 @media(max-width:800px){header .header-inner > .logo .brand-name{font-size:clamp(22px,5.8vw,30px)!important;}}
+
+/* FINAL HEADER BRAND SIZE — identical on all pages */
+header .header-inner a.logo > span.brand-name{display:inline-block!important;font-family:'Noto Sans Devanagari',sans-serif!important;font-size:36px!important;font-weight:900!important;line-height:1.2!important;letter-spacing:0!important;color:#f7c928!important;white-space:nowrap!important;text-shadow:1px 2px 3px rgba(0,0,0,.5)!important;}
+header .header-inner a.logo > span.brand-name strong{font-weight:900!important;}
+@media(max-width:800px){header .header-inner a.logo > span.brand-name{font-size:29px!important;}}
+@media(max-width:380px){header .header-inner a.logo > span.brand-name{font-size:25px!important;}}
