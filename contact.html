@@ -16,6 +16,14 @@
   <link rel="stylesheet" href="style.css">
 
   <style>
+    /* Keep the shop name prominent in the Contact page header */
+    .header-inner .logo span { font-size: clamp(26px, 3vw, 36px); }
+    @media (max-width: 800px) {
+      .header-inner .logo span { font-size: clamp(25px, 6vw, 34px); }
+    }
+    @media (max-width: 420px) {
+      .header-inner .logo span { font-size: 25px; }
+    }
     .store-photo-wrapper {
       width: 100%;
       margin: 25px auto;
